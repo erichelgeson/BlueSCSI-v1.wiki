@@ -1,6 +1,6 @@
 ## Setup Arduino IDE
 
-1. Install Arduino IDE 1.8.x - https://www.arduino.cc/en/software - Instructions may require extra steps to allow for serial/usb access. Read all instructions carefully.
+1. Install Arduino IDE 1.8.x - https://www.arduino.cc/en/software - Instructions may require extra steps to allow for serial/usb access depending on your OS. Read all instructions carefully.
 1. Follow these instructions _**carefully**_ as well - https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation
     1. Note I used the `Arduino SAM Boards (32-bits ARM) Cortext-M3)` version `1.6.12`
     1. Additional Help https://sites.google.com/site/ericmklaus/projects-1/stm32f103-minimum-system-development-board/arduino-ide-for-stm32103-board
