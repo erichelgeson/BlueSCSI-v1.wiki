@@ -21,4 +21,21 @@ https://support.jlcpcb.com/article/44-how-to-export-kicad-pcb-to-gerber-files
 
 ## Parts
 
-Soon.
+STM32F103C8T6 aka BluePill board. Beware of fake/scams. Look for reviews
+
+2x 330 Resistor nets https://www.mouser.com/ProductDetail/652-4610X-1LF-330
+
+2x 220 Resistor nets https://www.mouser.com/ProductDetail/652-4610X-1LF-220
+
+2x Diodes https://www.mouser.com/ProductDetail/583-1N5818-T
+
+SD Card Holder  https://www.mouser.com/ProductDetail/538-104031-0811
+
+50 PIN SCSI header https://lcsc.com/product-detail/IDC-Connectors_BOOMELE-Boom-Precision-Elec-C30006_C30006.html
+  - May just use 2 rows of headers below too
+
+### Optional
+
+Floppy/Berg Power header https://www.mouser.com/ProductDetail/571-1718254
+
+Headers https://www.mouser.com/ProductDetail/872-920-0011-01
