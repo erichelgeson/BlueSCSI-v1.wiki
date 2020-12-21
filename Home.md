@@ -55,8 +55,7 @@ Not available on Mouser:
 
 50 PIN SCSI header https://lcsc.com/product-detail/IDC-Connectors_BOOMELE-Boom-Precision-Elec-C30006_C30006.html
   - May substitute with 2 rows of headers from above.
-  - Note on header notch - it appears some headers are notched differently. Be sure to note PIN 1/red stripe on the cable match up.
-    - Example of am **incorrect** one - https://www.digikey.com/en/products/detail/on-shore-technology-inc/302-R501/2794253
+  - **Note on Right angle connectors** - it appears Right angle headers are notched differently then the pin out. Be sure to note PIN 1/red stripe on the cable match up.
 
 ### Optional
 
