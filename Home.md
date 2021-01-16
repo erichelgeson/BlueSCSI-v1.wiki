@@ -1,5 +1,7 @@
 ## Setup Arduino IDE
 
+You only need to setup the Arduino IDE if you are planning on developing and contributing to the project. Otherwise flash a provided `.bin` file.
+
 1. Install `Arduino IDE` version `1.8.x` - https://www.arduino.cc/en/software
     1. Instructions may require extra steps to allow for serial/usb access depending on your OS. Read all instructions carefully.
 1. Follow these instructions _**carefully**_ as well - https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation
