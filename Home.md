@@ -4,8 +4,12 @@ If your computer is not listed below - it may be compatible but there is no guar
 
 ### Compatible
 
+#### Tested by Me
+
 SE, SE/30, Classic, Classic II, Color Classic, LC I/II/III
 
+#### Reported by others
+[IIcx](https://68kmla.org/forums/topic/61045-arduino-scsi-device-work-in-progress/?do=findComment&comment=663077)
 ### Incompatible 
 
 Plus
