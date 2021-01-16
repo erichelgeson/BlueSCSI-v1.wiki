@@ -1,3 +1,15 @@
+## Compatibility
+
+If your computer is not listed below - it may be compatible but there is no guarantee it will work. This device is designed and tested to work with pre-PowerPC Macs.
+
+### Compatible
+
+SE, SE/30, Classic, Classic II, Color Classic, LC I/II/III
+
+### Incompatible 
+
+Plus
+
 ## Setup Arduino IDE
 
 You only need to setup the Arduino IDE if you are planning on developing and contributing to the project. Otherwise flash a provided `.bin` file.
