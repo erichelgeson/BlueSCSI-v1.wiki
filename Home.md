@@ -13,6 +13,27 @@
 
 ## Flashing
 
+When flashing you have two options:
+
+Flash by setting up the Arduino IDE and re-compiling and programming. If you are a developer and plan to contribute this method is what you should use.
+
+You may also flash the `.bin` file directly from STM32CubeProgrammer. If you are not a developer and just wish to get the code to the Arduino, use this (as development environment setup can be a bit tricky!)
+
+### Using STLink v2
+
+0. Remove SD Card
+0. Make sure the STLink is up to date - [Latest Firmware](https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link007.license=1610785194992.product=STSW-LINK007.version=2.37.26.html)
+1. Connect pins SWDIO(2), GND(4), SWCLK(6), and 3.3v(8) from the programmer to the Blue Pill. NOTE: These are not the same as Serial ports.
+1. Using Arduino Studio Select Tools -> Upload Method -> STLink.
+1. You should see the LED PC_13 flashing indicating no SD Card detected.
+1. Insert SD Card, boot on your favorite Mac!
+
+#### Trouble Shooting
+
+If the device is not detected you may need to hold reset, click program, once it is detected release reset.
+
+If you are unable to get the device in DFU mode for programming you may need to use [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) to erase the chip.
+
 ### Using UART Serial
 
 I used these - but any USB->TTL device should work https://www.amazon.com/gp/product/B07D6LLX19/
@@ -27,6 +48,10 @@ I used these - but any USB->TTL device should work https://www.amazon.com/gp/pro
 1. Unplug UART device.
 1. Set the BOOT0 jumper to 0
 1. Insert SD Card, boot on your favorite Mac!
+
+### Using USB HID
+
+Note: I have not been able to get this method to work.
 
 ## Making Gerber files
 
