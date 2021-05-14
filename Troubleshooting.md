@@ -89,7 +89,7 @@ If the troubleshooting above doesn’t work, or there’s another issue, continu
 
 * Do not adjust any jumpers on the BluePill microcontroller itself(the 2 near the USB port). Those are used for programming the device and can potentially erase the memory
 
-* If you purchased a kit, first go through the Troubleshooting-Kit steps to ensure everything is right with your hardware
+* If you purchased a kit, first go through the Troubleshooting Hardware steps above to ensure everything is correct.
 
 * Remove the SD card, power it just through MicroUSB or the Berg connector. It should flash 5x which means no SD card found. If it doesn’t, that means there’s another problem
 
