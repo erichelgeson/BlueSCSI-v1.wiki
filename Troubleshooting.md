@@ -108,14 +108,14 @@ Also ensure that nothing on the BlueSCSI has been shorted out at all. Any time y
 
 This means that no images could be found.
 
-* Ensure images are named correctly, such as HD10_512.hda . Verify that there are no hidden file extensions(Windows and Mac OS like to hide file extensions by default). Ensure its’s not really HD10_512.hda.img for example
+* Ensure images are named correctly, such as `HD10_512.hda` . Verify that there are no hidden file extensions(Windows and Mac OS like to hide file extensions by default). Ensure its’s not really `HD10_512.hda.img` for example
 
 * Use one of the pre-made images on Macintosh Garden - https://macintoshgarden.org/apps/bluescsi
 
-* Check the LOG.txt file on the root of the SD card, that will show specific details about what the BlueSCSI tried to do
+* Check the `LOG.txt` file on the root of the SD card, that will show specific details about what the BlueSCSI tried to do
 
 
-## C13 LED flashes 5x
+## PC13 LED flashes 5x
 
 This means the SD card cannot be found
 
