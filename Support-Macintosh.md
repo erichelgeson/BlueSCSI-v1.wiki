@@ -6,7 +6,7 @@ SE/30, Classic, Classic II, Mac IIci, Color Classic, LC I/II/III, LC 475, LC 575
 
 ## Plus
 
-The Plus does not provide TERM POWER. It must be powered via the berg connector or USB on the BluePill.
+The Plus does not provide TERM POWER. It must be powered via the berg connector or USB on the BluePill.  You can alternatively [modify your logic board by adding a diode](https://retroguy.blog/2020/01/14/booting-a-mac-plus-out-of-an-external-scsi2sd-card/) which will allow the SCSI connector to provide termination power
 
 You must also have a 1.0-c or above. A 1.0-b can be bodged to a 1.0-c.
 
@@ -18,9 +18,7 @@ Some users have reported that SE's have an incompatible SCSI chipset. Some NCR c
 
 ## IIsi
 
-The Plus does not provide TERM POWER. It must be powered via the berg connector or USB on the BluePill.
-
-You must also have a 1.0-c or above. A 1.0-b can be bodged to a 1.0-c.
+The IIsi does not provide TERM POWER. It must be powered via the berg connector or USB on the BluePill.
 
 From the IIsi service manual:
 "The 85C80 [SCSI controller] does not provide the internal SCSI disk drive with termination power; the drive provides the termination power.”
