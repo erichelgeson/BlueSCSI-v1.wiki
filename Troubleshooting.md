@@ -99,6 +99,8 @@ If the troubleshooting above doesn’t work, or there’s another issue, continu
 
 * If you have another computer to try it on, give it a try on there.
 
+* See if your system is supported or there are any notes on the [Supported Systems](https://github.com/erichelgeson/BlueSCSI/wiki/Supported-Systems) page
+
 ## No Power
 
 Most computers should provide SCSI termination power through the SCSI cable, which is enough to power the BluePill(Mac Plus is a known exception unless you do a mod, Mac IIsi also does not provide term power), but it’s entirely possible a computer doesn’t for whatever reason. Unplug the BlueSCSI from the computer’s SCSI Connection and try to power it either through the MicroUSB port on the BluePill, or 5v through the Berg connector. If it lights up at all, it’s possible you computer doesn’t provide the correct SCSI termination power. If that’s the case, you can get a cheap Molex to Floppy(Berg) power connector and use it that way, or power it through USB
