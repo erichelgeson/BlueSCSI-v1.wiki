@@ -1,0 +1,31 @@
+## Working without issue
+
+SE/30, Classic, Classic II, Mac IIci, Color Classic, LC I/II/III, LC 475, LC 575
+
+# Working with caveats
+
+## Plus
+
+The Plus does not provide TERM POWER. It must be powered via the berg connector or USB on the BluePill.
+
+You must also have a 1.0-c or above. A 1.0-b can be bodged to a 1.0-c.
+
+Currently all ROM versions work - but only System 7 will run on it. System 6 will freeze at boot.
+
+## SE
+
+Some users have reported that SE's have an incompatible SCSI chipset. Some NCR chipsets may not work.
+
+## IIsi
+
+The Plus does not provide TERM POWER. It must be powered via the berg connector or USB on the BluePill.
+
+You must also have a 1.0-c or above. A 1.0-b can be bodged to a 1.0-c.
+
+From the IIsi service manual:
+"The 85C80 [SCSI controller] does not provide the internal SCSI disk drive with termination power; the drive provides the termination power.”
+
+## PowerMacs
+
+Some users have reported success in PowerMac computers with the latest firmware. Not officially supported but may work for you.
+
