@@ -9,6 +9,7 @@ If you purchased a pre-assembled kit, or have already gone through the hardware 
 ## General
 * Do not adjust any jumpers on the BluePill microcontroller itself(the 2 near the USB port). Those are used for programming the device and can potentially erase the memory
 * Double check solder connections. Ensure no solder bridges, cold or broken solder joints, bad solder connections, etc. If in doubt, can’t hurt to touch it up.
+
 ![](https://raw.githubusercontent.com/TomRBarber/BlueSCSI/main/docs/images/SolderExamples.jpg)
 
 * Make sure Resistor networks are facing the correct way, and the Bluepill is inserted onto the board with the USB next to the SD.
