@@ -47,22 +47,16 @@ This means the SD card cannot be found
   * With a multimeter in continuity mode, check the following pins on the SD card slot, make sure they contact the pins correct pins on the bluepill.  
 
 
-|=======================
-|SD Socket|BluePill 
-|1    |N/C
-|2    |A6 
-|3    |Gnd
-|4    |A5
-|5    |3.3V
-|6    |A7
-|7    |A4
-|8    |N/C
-|=======================
 
-| Column 1 Header | Column 2 Header | Column 3 Header |
-| --------------- | --------------- | --------------- |
-| Row 1 Column 1 | Row 1 Column 2 | Row 1 Column 3 |
-| Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 |
-| Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 |
+| SD Socket| BluePill |
+| --------------- | --------------- |
+| 1 | N/C |
+| 2 | A6 |
+| 3 | Gnd |
+| 4 | A5 |
+| 5 | 3.3v |
+| 6 | A7 |
+| 7 | A4 |
+| 8 | N/C |
 
 # Troubleshooting - Pre-Assembled
