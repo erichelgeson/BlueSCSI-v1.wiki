@@ -44,7 +44,7 @@ This means the SD card cannot be found
 
 ![](https://raw.githubusercontent.com/TomRBarber/BlueSCSI/main/docs/images/SDCard.jpg)
 
-  * With a multimeter in continuity mode, check the following pins on the SD card slot, make sure they contact the pins correct pins on the BluePill.  
+  * With a multimeter in continuity mode, check the following pins on the SD card slot, make sure they contact the correct pins on the BluePill.  
 
 
 
