@@ -1,4 +1,4 @@
-## Working without issue
+# Working without issue
 
 SE/30, Classic, Classic II, Mac IIci, Color Classic, LC I/II/III, LC 475, LC 575
 
