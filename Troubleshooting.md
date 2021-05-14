@@ -12,11 +12,11 @@ If you purchased a pre-assembled kit, or have already gone through the hardware 
 
 ![](https://raw.githubusercontent.com/TomRBarber/BlueSCSI/main/docs/images/SolderExamples.jpg)
 
-* Make sure Resistor networks are facing the correct way, and the Bluepill is inserted onto the board with the USB next to the SD.
+* Make sure Resistor networks are facing the correct way, and the BluePill is inserted onto the board with the USB next to the SD.
 
 ![](https://github.com/TomRBarber/BlueSCSI/raw/main/docs/images/orientation.png)
 
-* Check the chip on the Bluepill itself, make sure no solder balls or anything(If there are, sometimes you can just knock them off with a small screwdriver or toothpick, sometimes you’ll need to use an iron and flux/wick)
+* Check the chip on the BluePill itself, make sure no solder balls or anything(If there are, sometimes you can just knock them off with a small screwdriver or toothpick, sometimes you’ll need to use an iron and flux/wick)
 
 ![](https://github.com/TomRBarber/BlueSCSI/raw/main/docs/images/SolderBridge.jpg)
 
@@ -30,7 +30,7 @@ If you purchased a pre-assembled kit, or have already gone through the hardware 
 
 ## No Power
 
-Most computers should provide SCSI termination power through the SCSI cable, which is enough to power the Bluepill(Mac Plus is a known exception unless you do a mod), but it’s entirely possible a computer doesn’t for whatever reason. Unplug the BlueSCSI from the computer’s SCSI Connection and try to power it either through the MicroUSB port on the BluePill, or 5v through the Berg connector. If it lights up at all, it’s possible you computer doesn’t provide the correct SCSI termination power. Double check all your solder joints on the BluePill, SCSI connector, and Resistor networks. If those are good, you can get a cheap Molex to Floppy(Berg) power connector and use it that way.
+Most computers should provide SCSI termination power through the SCSI cable, which is enough to power the BluePill(Mac Plus is a known exception unless you do a mod), but it’s entirely possible a computer doesn’t for whatever reason. Unplug the BlueSCSI from the computer’s SCSI Connection and try to power it either through the MicroUSB port on the BluePill, or 5v through the Berg connector. If it lights up at all, it’s possible you computer doesn’t provide the correct SCSI termination power. Double check all your solder joints on the BluePill, SCSI connector, and Resistor networks. If those are good, you can get a cheap Molex to Floppy(Berg) power connector and use it that way.
 
 Also ensure that nothing on the BlueSCSI has been shorted out at all. Any time you’re working on it make sure any headers from components aren’t resting on a conductive surface.
 
@@ -44,7 +44,7 @@ This means the SD card cannot be found
 
 ![](https://raw.githubusercontent.com/TomRBarber/BlueSCSI/main/docs/images/SDCard.jpg)
 
-  * With a multimeter in continuity mode, check the following pins on the SD card slot, make sure they contact the pins correct pins on the bluepill.  
+  * With a multimeter in continuity mode, check the following pins on the SD card slot, make sure they contact the pins correct pins on the BluePill.  
 
 
 
@@ -100,7 +100,7 @@ If the troubleshooting above doesn’t work, or there’s another issue, continu
 
 ## No Power
 
-Most computers should provide SCSI termination power through the SCSI cable, which is enough to power the Bluepill(Mac Plus is a known exception unless you do a mod, Mac IIsi also does not provide term power), but it’s entirely possible a computer doesn’t for whatever reason. Unplug the BlueSCSI from the computer’s SCSI Connection and try to power it either through the MicroUSB port on the BluePill, or 5v through the Berg connector. If it lights up at all, it’s possible you computer doesn’t provide the correct SCSI termination power. If that’s the case, you can get a cheap Molex to Floppy(Berg) power connector and use it that way, or power it through USB
+Most computers should provide SCSI termination power through the SCSI cable, which is enough to power the BluePill(Mac Plus is a known exception unless you do a mod, Mac IIsi also does not provide term power), but it’s entirely possible a computer doesn’t for whatever reason. Unplug the BlueSCSI from the computer’s SCSI Connection and try to power it either through the MicroUSB port on the BluePill, or 5v through the Berg connector. If it lights up at all, it’s possible you computer doesn’t provide the correct SCSI termination power. If that’s the case, you can get a cheap Molex to Floppy(Berg) power connector and use it that way, or power it through USB
 
 Also ensure that nothing on the BlueSCSI has been shorted out at all. Any time you’re working on it make sure any headers from components aren’t resting on a conductive surface.
 
