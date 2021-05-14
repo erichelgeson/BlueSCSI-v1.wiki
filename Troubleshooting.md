@@ -65,9 +65,10 @@ This means the SD card cannot be found
 
 * Make sure all Flux is cleaned off the board, a toothbrush with rubbing alcohol on it tends to work well.
 
-* SD Cards need to be either ExFAT or Fat32 formatted(ExFAT gives better performance). They must be using MBR, not GPT or Apple partition scheme.
+* SD Cards need to be either exFAT or Fat32 formatted(exFAT gives better performance). 
+  * **Use MBR**, not GPT or Apple partition scheme.
 
-* The tool on https://www.sdcard.org/downloads/formatter/ tends to work well for resolving formatting issues. Chose the “Overwrite format” option.
+* [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/) works well for resolving formatting issues. Chose the “Overwrite format” option.
 
 * If you have another SD card, give that a try.
 
