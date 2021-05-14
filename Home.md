@@ -1,1 +1,1 @@
-BlueSCSI & ArdSCSino are hardware that reproduces SCSI devices (hard disks) with a STM32F103C (aka Blue Pill.)
+BlueSCSI reproduces SCSI devices (hard disks) with a STM32F103C (aka Blue Pill.)
