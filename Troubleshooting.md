@@ -79,7 +79,7 @@ It could also mean that it’s running the default “blink” program that ofte
 
 ## Further troubleshooting
 
-If the troubleshooting above doesn’t work, or there’s another issue, continue onto the Troubleshooting - Pre-Assembled section
+If the troubleshooting above doesn’t work, or there’s another issue, continue onto the Troubleshooting Software section
 
 
 # Troubleshooting Software
