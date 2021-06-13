@@ -4,6 +4,8 @@
 
 This page is split up into links so you can "choose your own adventure"!
 
+Follow the questions and links on this page to guide you through everything you need to get up and running.
+
 **My BlueSCSI is :**
 
 * [Fully assembled from https://scsi.blue](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#assembled)
