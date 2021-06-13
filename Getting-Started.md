@@ -6,7 +6,7 @@ This page is split up into links so you can "choose your own adventure"!
 
 Follow the questions and links on this page to guide you through everything you need to get up and running.
 
-**My BlueSCSI is :**
+_**My BlueSCSI is :**_
 
 * [Fully assembled from https://scsi.blue](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#assembled)
 * [Kit from https://scsi.blue](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#kit)
@@ -17,7 +17,7 @@ Follow the questions and links on this page to guide you through everything you 
 
 Great! Everything has been tested and is ready to go.
 
-Do you want to:
+_**Do you want to:**_
 
 * [Use a premade image for your Mac?](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#premade-image)
 * [Use a blank image and install the OS yourself?](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#blank-image)
@@ -26,7 +26,7 @@ Do you want to:
 
 You can do this! Get your soldering iron out and head over to the [assembly instructions](https://github.com/erichelgeson/BlueSCSI/blob/main/docs/assembly.md#assembly).
 
-Afterwards, [continue on to assembled.](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#somewhere-else)
+Afterwards, [continue on to assembled.](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#assembled)
 
 If you're having trouble check out the [troubleshooting guide](https://github.com/erichelgeson/BlueSCSI/wiki/Troubleshooting)
 
