@@ -1,0 +1,49 @@
+(WIP - adding links and such still) 
+
+# Start Here
+
+This page is split up into links so you can "choose your own adventure"!
+
+**My BlueSCSI is :**
+
+* [Fully assembled from https://scsi.blue](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#assembled)
+* [Kit from https://scsi.blue](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#kit)
+* [A kit I sourced and assembled myself](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#kit)
+* [I got it from somewhere else](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#somewhere-else)
+
+### Assembled
+
+Great! Everything has been tested and is ready to go.
+
+Do you want to:
+
+* Use a premade image for your Mac?
+* Use a blank image and install the OS yourself?
+
+### Kit
+
+You can do this! Get your soldering iron out and head over to assembly.
+
+Afterwards, continue here #assembled
+
+If you're having trouble jump on Discord.
+
+### Somewhere Else
+
+Oh no! If you purchased from someone that is not listed on https://scsi.blue they are not supporting the project and are violating the non-commercial license of this project. Please let us know.
+
+### Premade Image
+
+Premade images are great for getting started - just drop the file on your SD Card with the correct name and you're all set.
+
+Go here to checkout our premade images.
+
+Now that you're up and running you'll probably want to load some software on your image.
+
+Something not working? Checkout Troubleshooting or join us on Discord
+
+### Blank Image
+
+If you want the full vintage experience of installing and configuring your OS this you're in the right place. You can grab a pre-formatted image here and drop it on your SD card. Note any blank file will work, these are just pre-formatted HFS and ready to install.
+
+Now that you're up and running you'll probably want to load some software on your image.
