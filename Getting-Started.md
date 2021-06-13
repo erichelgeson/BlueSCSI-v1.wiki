@@ -17,8 +17,8 @@ Great! Everything has been tested and is ready to go.
 
 Do you want to:
 
-* Use a premade image for your Mac?
-* Use a blank image and install the OS yourself?
+* [Use a premade image for your Mac?](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#premade-image)
+* [Use a blank image and install the OS yourself?](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#blank-image)
 
 ### Kit
 
