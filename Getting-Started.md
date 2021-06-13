@@ -26,7 +26,7 @@ You can do this! Get your soldering iron out and head over to the [assembly inst
 
 Afterwards, [continue on to assembled.](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#somewhere-else)
 
-If you're having trouble jump on Discord.
+If you're having trouble check out the [troubleshooting guide](https://github.com/erichelgeson/BlueSCSI/wiki/Troubleshooting)
 
 ### Somewhere Else
 
@@ -40,7 +40,7 @@ Go here to checkout our premade images.
 
 Now that you're up and running you'll probably want to load some software on your image.
 
-Something not working? Checkout Troubleshooting or join us on Discord
+If you're having trouble check out the [troubleshooting guide](https://github.com/erichelgeson/BlueSCSI/wiki/Troubleshooting)
 
 ### Blank Image
 
