@@ -141,6 +141,12 @@ It could also mean that it’s running the default “blink” program that ofte
 
 * Format your card as ExFat - users have seen quite a jump in performance.
 
+## Sad Mac, Bomb error at startup, crashes
+
+* Format your SDCard using the [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/)
+
+* Try another SD card(preferably a different brand), even if your SD card works in another BlueSCSI
+
 ## Further Troubleshooting
 
 If the troubleshooting above doesn’t work, or there’s another issue. Join us on Discord and ask in the BlueSCSI-support channel(link to the Discord can be found on the main BlueSCSI Github page). It has many contributors of the BlueSCSI project and knowledgable BlueSCSI users
