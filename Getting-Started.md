@@ -1,5 +1,3 @@
-(WIP - adding links and such still) 
-
 # Start Here
 
 This page is split up into links so you can "choose your own adventure"!
