@@ -1,1 +1,1 @@
-<img src="https://scsi.blue/bluescsi.png" alt="BlueSCSI Logo" width="200"/>
+<a href="https://scsi.blue"><img src="https://scsi.blue/bluescsi.png" alt="BlueSCSI Logo" width="200"/></a>
