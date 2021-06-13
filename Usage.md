@@ -34,7 +34,7 @@ If no image files are found PC13 will pulse on and off. Check the LOG.txt on the
 
 ### Premade Images
 
-Premade images are handy to just drop onto your SD card and go. You can use an emulator such as (Basilisk II)[https://www.emaculation.com/doku.php/basiliskii_osx_setup] on your modern machine to get software from places like the [Macintosh Garden](https://macintoshgarden.com) to your vintage mac.
+Premade images are handy to just drop onto your SD card and go. You can use an emulator such as [Basilisk II](https://www.emaculation.com/doku.php/basiliskii_osx_setup) on your modern machine to get software from places like the [Macintosh Garden](https://macintoshgarden.com) to your vintage mac.
 
 * Premade for RaSCSI work on BlueSCSI too - Rename the files based on the Usage instructions above. - http://macintoshgarden.org/apps/rascsi-68kmla-edition
 
@@ -43,7 +43,7 @@ Premade images are handy to just drop onto your SD card and go. You can use an e
 These are blank, formatted drives. If you want to install an OS or software on an empty drive, use one of these.
 
 * Preformatted HFS blank images in various sizes - https://github.com/erichelgeson/BlueSCSI/tree/main/docs/MacHD.zip
- - Unzip and rename to use.
+ - Unzip and rename following the naming convention above to use.
 
 ### Custom Disk Images (Advanced)
 
