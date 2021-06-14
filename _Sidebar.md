@@ -14,3 +14,4 @@
   * [Flashing](https://github.com/erichelgeson/BlueSCSI/wiki/Flashing)
   * [BluePills](https://github.com/erichelgeson/BlueSCSI/wiki/BluePill-(STM32)-Compatibility-(Clones-Fakes))
   * [External LED](https://github.com/erichelgeson/BlueSCSI/wiki/External-LED)
+* [Variants](https://github.com/erichelgeson/BlueSCSI/wiki/Variants)
