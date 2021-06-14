@@ -20,6 +20,3 @@ Only open, non-commercial variants will be listed on this page.
 
 * https://github.com/xunker/blue-gs
 
-## Macintosh Portable
-
-* 
