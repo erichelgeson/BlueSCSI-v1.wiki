@@ -16,6 +16,10 @@ Only open, non-commercial variants will be listed on this page.
 
 * https://github.com/androda/PCBDesigns/tree/main/BlueSCSI/PowerBook
 
+## Macintosh Portable
+
+* https://github.com/androda/PCBDesigns/tree/main/BlueSCSI/MacPortable/
+
 ## IIgs & //e
 
 * https://github.com/xunker/blue-gs
