@@ -33,6 +33,8 @@ For example on the 6100's cable the HDD is usually plugged into the last locatio
 
 # Amiga
 
+Currently none of the core developers have Amiga machines to test with so these are reported by the community.
+
 ## Working
 
 ## Not working 
