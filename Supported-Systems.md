@@ -2,7 +2,7 @@
 
 ## Working without issue
 
-SE/30, Classic, Classic II, Mac IIci, Color Classic, LC I/II/III, LC 475, LC 575
+SE/30, Classic, Classic II, Mac IIci, Color Classic, LC I/II/III, LC 475, LC 575, 6100
 
 ## Working with caveats
 
@@ -27,8 +27,9 @@ From the IIsi service manual:
 
 ### PowerMacs
 
-Some users have reported success in PowerMac computers with the latest firmware. Not officially supported but may work for you.
+Be sure to use the shortest cable possible and check voltage of your TERMPOWER.
 
+For example on the 6100's cable the HDD is usually plugged into the last location. This will be too long of a run for termination to work properly so you will have to place it mid-chain. We are exploring (and there are variants) with active termination which should handle longer cable runs.
 
 # Amiga
 
