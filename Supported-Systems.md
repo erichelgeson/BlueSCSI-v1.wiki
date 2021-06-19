@@ -2,7 +2,7 @@
 
 ## Working without issue
 
-SE/30, Classic, Classic II, Mac IIci, Color Classic, LC I/II/III, LC 475, LC 575, 6100
+SE/30, Classic, Classic II, Mac IIci, Color Classic, LC II/III, LC 475, LC 575, 6100
 
 ## Working with caveats
 
@@ -12,11 +12,17 @@ The Plus does not provide TERM POWER. It must be powered via the berg connector 
 
 You must also have a 1.0-c or above. A 1.0-b can be bodged to a 1.0-c.
 
-Currently all ROM versions work - but only System 7 will run on it. System 6 will freeze at boot.
+Currently all ROM versions work.
+
+**NOTE:** You can not use the LIDO SCSI Driver with the Plus and System 6 - It will make very odd noises and not boot.
 
 ### SE
 
 Some users have reported that SE's have an incompatible SCSI chipset. Some NCR chipsets may not work.
+
+### LC 1
+
+Some users have reported that using more than one images does not work.
 
 ### IIsi
 
