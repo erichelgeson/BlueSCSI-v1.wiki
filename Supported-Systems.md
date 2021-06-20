@@ -14,7 +14,7 @@ You must also have a 1.0-c or above. A 1.0-b can be bodged to a 1.0-c.
 
 Currently all ROM versions work.
 
-**NOTE:** You can not use the LIDO SCSI Driver with the Plus and System 6 - It will make very odd noises and not boot.
+**NOTE:** You can not use the LIDO or SilverLining SCSI Driver with the Plus and System 6 - It will make very odd noises and not boot.
 
 ### SE
 
