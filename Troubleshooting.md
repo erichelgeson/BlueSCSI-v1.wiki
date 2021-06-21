@@ -1,8 +1,8 @@
 # Choose one: 
 
-* [Kit Troubleshooting](https://github.com/erichelgeson/BlueSCSI/wiki/Troubleshooting#troubleshooting-hardware)
+* [Kit Troubleshooting](https://github.com/erichelgeson/BlueSCSI/wiki/Troubleshooting#troubleshooting-hardware) (Hardware)
 
-* [Fully Assembled Troubleshooting](https://github.com/erichelgeson/BlueSCSI/wiki/Troubleshooting#troubleshooting-software)
+* [Fully Assembled Troubleshooting](https://github.com/erichelgeson/BlueSCSI/wiki/Troubleshooting#troubleshooting-software) (Software)
 
 # Troubleshooting Hardware
 ## General
@@ -145,6 +145,8 @@ It could also mean that it’s running the default “blink” program that ofte
 * Format your SDCard using the [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/)
 
 * Try another SD card(preferably a different brand), even if your SD card works in another BlueSCSI
+
+* Try using a different SCSI Driver such as [Apple](https://macintoshgarden.org/apps/apple-hd-sc-setup-753-patch), [Silver Lining](https://macintoshgarden.org/apps/lacie-silverlining-531-more), or[FWB HD ToolKit](https://macintoshgarden.org/search/node/FWB%20Hard%20Disk%20ToolKit). Many pre-made images are formatted with LIDO which works well for many, but not all. 
 
 ## Further Troubleshooting
 
