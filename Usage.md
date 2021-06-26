@@ -36,7 +36,12 @@ If no image files are found PC13 will pulse on and off. Check the LOG.txt on the
 
 Premade images are handy to just drop onto your SD card and go. You [one of these methods](https://github.com/erichelgeson/BlueSCSI/wiki/Transferring-files-(Mac)) on your modern machine to transfer files & software from places like the [Macintosh Garden](https://macintoshgarden.com) to your vintage mac.
 
+* A collection of blanks and premade images - https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg
+
 * Premade for RaSCSI work on BlueSCSI too - Rename the files based on the Usage instructions above. - http://macintoshgarden.org/apps/rascsi-68kmla-edition
+
+* A nice image that works with the Mac Plus with 1000 apps/games - https://archive.org/details/macpack-20210619
+
 
 ### Blanks
 
