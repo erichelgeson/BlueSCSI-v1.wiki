@@ -1,6 +1,6 @@
 # TLDR
 
-When using the BlueSCSI on a Vintage Mac you can expect about `1024KB/sec` read, `900KB/sec` write, `1ms` seek. Keep reading to see what factors may influence your speed.
+When using the BlueSCSI on a Vintage Mac you can expect about `1228KB/sec` read, `900KB/sec` write, `1ms` seek. Keep reading to see what factors may influence your speed.
 
 # Help us collect data
 
@@ -11,6 +11,10 @@ If you'd like to share, please [fill out this form with your own benchmark data]
 These are 25-30 year old computers, there are many things that change the profile of the performance you get. 
 
 The main thing to remember is to enjoy your vintage computer.
+
+## SCSI Driver
+
+On Macintosh drives there is a SCSI Driver installed. Some drivers preform better or worse on different machines. Learn more here: https://github.com/erichelgeson/BlueSCSI/wiki/Disk-Drivers-(Mac)
 
 ## Testing software
 
