@@ -9,6 +9,7 @@
   * [Mac CD to HDD (Hack!)](https://github.com/erichelgeson/BlueSCSI/wiki/Mac-CD-to-HDD-(Hack!))
 * [Trouble Shooting](https://github.com/erichelgeson/BlueSCSI/wiki/Troubleshooting)
   * [SD Card Compatibility](https://github.com/erichelgeson/BlueSCSI/wiki/SD-Cards)
+  * [Termination](https://github.com/erichelgeson/BlueSCSI/wiki/Termination)
 * Advanced
   * [SCSI Vendor Config](https://github.com/erichelgeson/BlueSCSI/wiki/SCSI-Vendor-Config)
   * [Flashing](https://github.com/erichelgeson/BlueSCSI/wiki/Flashing)
