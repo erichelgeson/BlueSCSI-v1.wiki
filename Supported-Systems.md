@@ -31,6 +31,12 @@ From the IIsi service manual:
 
 It is recommended to use the BERG or external power to drive the BlueSCSI when using PowerPC machines. The TERMPOWER is not on the same 5v and may dip causing issues.
 
+# Samplers 
+
+## Working
+
+Kurzweil K2500 via @MkIIkeys Discord
+
 # Amiga
 
 Currently none of the core developers have Amiga machines to test with so these are reported by the community.
