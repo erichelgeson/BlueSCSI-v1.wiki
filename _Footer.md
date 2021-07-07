@@ -1,0 +1,1 @@
+After assembly of kit we hv copy .bin file in bluescsi and we installed this kit on desktop pc.LED pc13 blinks 5x but pc doesnot shows drive .pls suggest how to rectify this problem
