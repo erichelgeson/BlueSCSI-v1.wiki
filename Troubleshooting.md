@@ -112,7 +112,8 @@ This means that no images could be found.
 
 * Ensure images are named correctly, such as `HD10_512.hda` . Verify that there are no hidden file extensions(Windows and Mac OS like to hide file extensions by default). Ensure its’s not really `HD10_512.hda.img` for example
 
-* Use one of the pre-made images on Macintosh Garden - https://macintoshgarden.org/apps/bluescsi
+* Use one of the pre-made images 
+https://github.com/erichelgeson/BlueSCSI/wiki/Usage#premade-images
 
 * Check the `LOG.txt` file on the root of the SD card, that will show specific details about what the BlueSCSI tried to do
 
