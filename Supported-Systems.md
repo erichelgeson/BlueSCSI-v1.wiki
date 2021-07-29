@@ -2,7 +2,7 @@
 
 ## Working without issue
 
-SE/30, Classic, Classic II, Mac IIci, Color Classic, LC I/II/III, LC 475, LC 575, 6100, NeXT Cube 040, 7500/100 PPC
+SE/30, Classic, Classic II, Mac IIci, Quadra 700, Color Classic, LC I/II/III, LC 475, LC 575, 6100, NeXT Cube 040, 7500/100 PPC
 
 ## Working with caveats
 
