@@ -1,7 +1,5 @@
 **_This is a Draft_**
 
-**_This is a Draft_**
-
 The current design does not have pin outs for external LEDs. It may be added in a future revision.
 
 # Power
