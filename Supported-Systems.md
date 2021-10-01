@@ -45,6 +45,9 @@ Currently none of the core developers have Amiga machines to test with so these 
 
 ## Working
 
+Amiga 500 with an A590 running Workbench 1.3.
+
+
 ## Not working 
 
 * Amiga 2500UX with an A2091 SCSI card - Sees drive, but throws error.
