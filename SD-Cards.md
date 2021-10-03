@@ -11,6 +11,6 @@ There is some debate that that some SD cards do not support SPI - [but that seem
 Always remember to backup your data - SD Cards can fail too.
 
 
-## SanDisk and STM32 clones
+## SanDisk and WCH STM32 clones
 
 A few users have reported the WCH STM32 clones have issues with SanDisk SD cards. Not much more is known at this time but if you run into odd issues with a SanDisk please let us know and try a different SD card.
