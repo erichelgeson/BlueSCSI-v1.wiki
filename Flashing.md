@@ -8,7 +8,7 @@ When flashing you have two options:
 
 ### Setup STLinkV2
 
-Be sure to buy the "Clone" STLink V2 programmer - the official one does not seem to work as well.
+Be sure to buy the "Clone" STLink V2 programmer - **the official STLink programmer does not work**.
 
 * Make sure the STLinkV2 is up to date - [Latest Firmware](https://www.st.com/en/development-tools/stsw-link007.html)
 
