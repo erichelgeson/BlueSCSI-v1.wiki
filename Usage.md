@@ -8,7 +8,7 @@ The naming convention is as follows (file name max 32 characters). Note you may 
 ```
 HD - Hard Disk
 x - SCSI ID to attach to. 0-7 (though 7 on a Macintosh is the System)
-y - LUN ID - Set to 0 if unsure.
+y - LUN ID - Set to 0.
 512 - Sector size. Set to 512 if unsure. 256, 512, & 1024 supported.
 ```
 
