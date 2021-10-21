@@ -16,8 +16,9 @@ y - LUN ID - Set to 0 if unsure.
 
 If you'd like a video walk through of these steps here are a few:
 
-* [SD Card Prep](https://youtu.be/WuXM1oGt8cE)
-* [Create your own MacOS image](https://youtu.be/2O-2HR9pJlI)
+* [Getting your BlueSCSI working on your classic Mac is WAY easier than you think (Rons Computer Videos)](https://www.youtube.com/watch?v=szXAcwyee9g)
+* [Tutorial - SD Card Prep BlueSCSI (GeekyBit)](https://youtu.be/WuXM1oGt8cE)
+* [Tutorial - Blank Image BlueSCSI (GeekyBit)](https://youtu.be/2O-2HR9pJlI)
 
 
 ### Examples
