@@ -25,6 +25,8 @@
 
 * Make sure there are no conflicting SCSI IDs. If possible, remove any other SCSI devices.
 
+* If you have another SCSI cable, give that a try.
+
 * If you have another computer to try it on, give it a try on there.
 
 ## No Power
