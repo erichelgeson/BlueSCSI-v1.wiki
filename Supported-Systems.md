@@ -37,7 +37,8 @@ It is recommended to use the BERG or external power to drive the BlueSCSI when u
 
 ## Working
 
-Kurzweil K2500 via @MkIIkeys Discord
+* Kurzweil K2500 via @MkIIkeys Discord
+* Roland S-760 (tested by @bzeiss)
 
 # Amiga
 
