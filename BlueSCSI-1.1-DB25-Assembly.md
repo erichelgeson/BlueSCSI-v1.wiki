@@ -55,3 +55,6 @@ Assembly videos created by the community so far
 8. [Configure it](https://github.com/erichelgeson/BlueSCSI/wiki/Usage)
 9. Test it!
    * Plug it into your favorite Mac, run a benchmark with SCSI Director Pro, play some Lemmings, write a document in ClarisWorks, enjoy!
+
+## Built
+![](https://tom.scsi.blue/wp-content/uploads/2021/12/DB25-Built.jpg)
