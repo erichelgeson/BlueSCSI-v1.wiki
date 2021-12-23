@@ -1,6 +1,5 @@
 1.1 Desktop Assembly (document a work in progress)
 
-BlueSCSI 1.0 A/B/C Assembly
 
 # Before you start
 Read through all instructions before starting.
