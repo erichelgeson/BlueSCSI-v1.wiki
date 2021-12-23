@@ -45,8 +45,7 @@ None yet
    * **NOTE:** Consider adding headers to the board if you would like to have the BluePill removable.
 10. Place the BlueSCSI in the case
 11. [Configure it](https://github.com/erichelgeson/BlueSCSI/wiki/Usage)
-12. Test it!
-   * Plug it into your favorite Mac, run a benchmark with SCSI Director Pro, play some Lemmings, write a document in ClarisWorks, enjoy!
+12. Test it! Plug it into your favorite Mac, run a benchmark with SCSI Director Pro, play some Lemmings, write a document in ClarisWorks, enjoy!
 
 
 ## Built
