@@ -22,7 +22,7 @@ _**Do you want to:**_
 
 ### Kit
 
-You can do this! Get your soldering iron out and head over to the [assembly instructions](https://github.com/erichelgeson/BlueSCSI/blob/main/docs/assembly.md#assembly).
+You can do this! Get your soldering iron out and head over to the [assembly instructions](https://github.com/erichelgeson/BlueSCSI/wiki/Assembly).
 
 Afterwards, [continue on to assembled.](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started#assembled)
 
