@@ -1,7 +1,7 @@
 <a href="https://scsi.blue"><img src="https://scsi.blue/bluescsi.png" alt="BlueSCSI Logo" width="200"/></a>
 * [Home](/erichelgeson/BlueSCSI/wiki)
 * [**Getting Started**](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started)
-  * [Assembly](https://github.com/erichelgeson/BlueSCSI/blob/main/docs/assembly.md#assembly)
+  * [Assembly](https://github.com/erichelgeson/BlueSCSI/wiki/Assembly)
   * [Usage](https://github.com/erichelgeson/BlueSCSI/wiki/Usage)
   * [Performance](https://github.com/erichelgeson/BlueSCSI/wiki/Performance)
   * [Supported Systems](https://github.com/erichelgeson/BlueSCSI/wiki/Supported-Systems)
