@@ -28,7 +28,7 @@ Assembly videos created by the community so far
 
 # Building
 
-1. Solder the surface mount SD Card holder onto the bottom of the board. Use the [Drag Solder](https://www.youtube.com/watch?v=Z_KL4fWOMug) technique
+1. Solder the surface mount SD Card holder onto the board. Use the [Drag Solder](https://www.youtube.com/watch?v=Z_KL4fWOMug) technique
    * Once on, check continuity of all connections. Fixing this after the BluePill is on will be difficult.
    * Ensure the SD card fits and you dont have too much solder on the sides or contacts - if you do, you can use solder wick to clean some off
 
