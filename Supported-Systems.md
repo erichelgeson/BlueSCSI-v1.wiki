@@ -35,9 +35,9 @@ It is recommended to use the BERG or external power to drive the BlueSCSI when u
 
 ## Not Working
 
-### 4400
+### PowerMac 4400
 
-PowerMac 4400 - Users have reported it not working.
+Users have reported it not working.
 
 # Samplers 
 
