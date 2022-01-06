@@ -52,3 +52,5 @@ Amiga 500 with an A590 running Workbench 1.3. - Only sees drives as 500mb, possi
 ## Not working 
 
 * Amiga 2500UX with an A2091 SCSI card - Sees drive, but throws error.
+
+* PowerMac 4400 - Users have reported it not working.
