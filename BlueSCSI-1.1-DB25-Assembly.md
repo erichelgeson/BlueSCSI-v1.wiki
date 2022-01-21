@@ -13,8 +13,7 @@ Verify you have all the components
 * MicroSD Socket
 * (Optional) - 3d printed Case
 
-# Videos
-Assembly videos created by the community so far
+# Assembly videos
 
 [Branchus Creations - Building and setting up an external DB25 BlueSCSI (22:59)](https://www.youtube.com/watch?v=sbqkIQz7n78)
 
