@@ -68,7 +68,7 @@ Assembly videos created by the community so far
    * https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=c5cc83feff
 
 * Parts
-   * STM32F103C8T6 (U1) aka BluePill board. Beware of fake/scams. Look for reviews. Amazon, ebay, etc.
+   * STM32F103C8T6 (U1) aka BluePill board.
    * 2x 330 (RN2, RN4) Resistor nets https://www.mouser.com/ProductDetail/652-4610X-1LF-330
    * 2x 220 (RN1, RN3) Resistor nets https://www.mouser.com/ProductDetail/652-4610X-1LF-220
    * 2x Diodes https://www.mouser.com/ProductDetail/583-1N5818-T
