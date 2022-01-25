@@ -27,7 +27,7 @@ Verify you have all the components
 
 ![SD slot soldered](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_2-SDSlot_web.jpg)
 
-2. Solder the diode to the bottom of the board, ensure it is as flush with the PCB as possible.  Trim the excess legs
+2. Solder the diode to the bottom of the board. Take note of the orientation and ensure it is as flush with the PCB as possible.  Trim the excess legs when finished.
 
 ![Aligning the diode](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_3-Diode_web.jpg)
 
