@@ -52,7 +52,7 @@ _Note:_ Some assemblers have preferred to solder the BluePill's yellow headers o
 
 5. Solder on the DB25 connection
 
-(photo)
+![Add the BluePill](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_9-DB25port_web.jpg)
 
 6. Inspect your work
    * Double check for shorted/bridged pins, spots missing solder, etc.
