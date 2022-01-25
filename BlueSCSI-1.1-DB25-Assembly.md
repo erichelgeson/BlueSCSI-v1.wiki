@@ -36,10 +36,9 @@ Verify you have all the components
 3. Solder on the resistor nets, take note of the orientation, and the location of the 220's and 330's. Use the guide below for help.
 The dot on the resistor net should be on the left, signifying the first pin. The dot and text on the resistor net should be facing toward where the BluePill will be. 
 
-![Trim the diodes pins](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_7_Rnet_guide_web.jpg)
+![Renet Guide](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_7_Rnet_Guide_web.jpg)
 
-
-Some assemblers have preferred to solder the BluePill's yellow headers onto the board before soldering on the resistor nets. This may reduce the chance of installing the resistor nets in a way where they would block the installation of the BluePill later on.
+Note: Some assemblers have preferred to solder the BluePill's yellow headers onto the board before soldering on the resistor nets. This may reduce the chance of installing the resistor nets in a way where they would block the installation of the BluePill later on.
 ![Bluepill header pins](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_5-BluepillPins_web.jpg)
 ![Resistor nets installed](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_6_Rnets_web.jpg)
 
