@@ -29,7 +29,9 @@ Verify you have all the components
 
 2. Solder the diode to the bottom of the board, ensure it is as flush with the PCB as possible.  Trim the excess legs
 
-(photo)
+![Aligning the diode](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_3-Diode_web.jpg)
+
+![Trim the diodes pins](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_4-Diode_web.jpg)
 
 3. Solder on the resistor nets, take note of the orientation, and the location of the 220's and 330's
 
