@@ -24,6 +24,7 @@ Verify you have all the components
    * Ensure the SD card fits and you dont have too much solder on the sides or contacts - if you do, you can use solder wick to clean some off
 
 ![SD slot placement](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_1-SDslot_web.jpg)
+
 ![SD slot soldered](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_2-SDslot_web.jpg)
 
 2. Solder the diode to the bottom of the board, ensure it is as flush with the PCB as possible.  Trim the excess legs
