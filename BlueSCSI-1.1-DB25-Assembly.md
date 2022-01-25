@@ -58,7 +58,7 @@ _Note:_ Some assemblers have preferred to solder the BluePill's yellow headers o
    * Double check for shorted/bridged pins, spots missing solder, etc.
 7. Put it in the 3d printed case 
 
-![Add the case](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_10-WithCase_web.jpg)
+![Add the case](https://mac84.net/web/wp-content/uploads/bluescsi-db25/BlueSCSIDB25_10-Case-web.jpg)
 
 8. [Configure it](https://github.com/erichelgeson/BlueSCSI/wiki/Usage)
 9. Test it!
