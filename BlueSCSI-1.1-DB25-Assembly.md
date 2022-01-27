@@ -1,7 +1,9 @@
 1.1 DB25 Assembly - Work In Progress
 
 # Before you start
-Read through all instructions before starting.
+
+**Read through all instructions before starting.**
+**Read through all instructions before starting.**
 
 Verify you have all the components
 * Preprogrammed STM32 BluePill with 2x 20 pin headers
