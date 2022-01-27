@@ -3,6 +3,7 @@
 # Before you start
 
 **Read through all instructions before starting.**
+
 **Read through all instructions before starting.**
 
 Verify you have all the components
