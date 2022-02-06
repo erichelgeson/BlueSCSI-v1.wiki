@@ -10,3 +10,7 @@ Please note DB25 connectors can be different sizes.
 
 * Base https://github.com/erichelgeson/BlueSCSI/blob/main/3D-Files/1.1/BlueSCSI%201.1-a-DB25-Base.stl
 * Lid https://github.com/erichelgeson/BlueSCSI/blob/main/3D-Files/1.1/BlueSCSI%201.1-a-DB25-Lid.stl
+
+## 1.0-a/b/c Desktop
+
+https://github.com/erichelgeson/BlueSCSI/tree/main/3D-Files/1.0
