@@ -41,7 +41,7 @@ PowerBooks do not provide TERM POWER. It must be powered via the Berg connector 
 
 ### PowerMac 4400
 
-Users have reported it not working.
+Some users have reported issues with proper Termination, but have had success.
 
 # Samplers 
 
