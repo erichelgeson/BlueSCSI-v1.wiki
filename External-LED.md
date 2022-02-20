@@ -1,6 +1,4 @@
-**_This is a Draft_**
-
-The current design does not have pin outs for external LEDs. It may be added in a future revision.
+This is for version 1.0-a/b/c. Version 1.1 has dedicated pins.
 
 # Power
 
