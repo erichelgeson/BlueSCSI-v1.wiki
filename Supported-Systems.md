@@ -33,11 +33,9 @@ You must be on version `v1.0-20210410` or later.
 
 It is recommended to use the Berg or external power to drive the BlueSCSI when using PowerPC machines. The TERMPOWER is not on the same 5v and may dip causing issues.
 
-## PowerBook
+### PowerBook
 
 The external SCSI port on PowerBooks do not provide TERMPOWER. It must be powered via the Berg connector or USB on the BluePill.
-
-## Not Working
 
 ### PowerMac 4400
 
