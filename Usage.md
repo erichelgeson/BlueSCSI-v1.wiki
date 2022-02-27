@@ -55,7 +55,7 @@ These are blank, formatted drives. If you want to install an OS or software on a
 
 This technique is useful when you would like a disk image larger than the pre-built images in the previous section.
 
-The following instructions demonstrates the process using https://ss64.com/osx/dd.html[dd] on a modern Mac:
+The following instructions demonstrates the process using [dd](https://ss64.com/osx/dd.html) on a modern Mac:
 
 1. Open terminal.
 2. The following command will create a blank disk image. You can modify the command to suit your use.
