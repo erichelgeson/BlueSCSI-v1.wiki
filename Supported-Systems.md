@@ -33,9 +33,9 @@ You must be on version `v1.0-20210410` or later.
 
 It is recommended to use the Berg or external power to drive the BlueSCSI when using PowerPC machines. The TERMPOWER is not on the same 5v and may dip causing issues.
 
-## PowerBook 1400C
+## PowerBook
 
-PowerBooks do not provide TERM POWER. It must be powered via the Berg connector or USB on the BluePill.
+The external SCSI port on PowerBooks do not provide TERMPOWER. It must be powered via the Berg connector or USB on the BluePill.
 
 ## Not Working
 
@@ -67,6 +67,7 @@ Amiga 500 with an A590 running Workbench 1.3. - Only sees drives as 500mb, possi
 # PC
 
 ## Working
+
 * Adaptec AHA-1540/42CP SCSI controller (tested by Deksor)
 * Adaptec AHA-2940UW SCSI controller (tested by Deksor)
 * Kouwell KW-801V75 SCSI controller (tested by Deksor)
