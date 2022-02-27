@@ -18,7 +18,7 @@ Currently all ROM versions work.
 
 ### SE
 
-Some users have reported that SE's have an incompatible SCSI chipset. Some NCR chipsets may not work.
+SE's generally work though a small number of users have reported that some NCR chipsets may not work in the SE.
 
 ### IIsi
 
