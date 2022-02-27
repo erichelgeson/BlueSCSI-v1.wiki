@@ -1,4 +1,4 @@
-<a href="https://scsi.blue"><img src="https://scsi.blue/bluescsi.png" alt="BlueSCSI Logo" width="200"/></a>
+<a href="https://scsi.blue"><img src="https://scsi.blue/assets/bluescsi.45ffc49b.png" alt="BlueSCSI Logo" width="200"/></a>
 * [Home](/erichelgeson/BlueSCSI/wiki)
 * [**Getting Started**](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started)
   * [Assembly](https://github.com/erichelgeson/BlueSCSI/wiki/Assembly)
