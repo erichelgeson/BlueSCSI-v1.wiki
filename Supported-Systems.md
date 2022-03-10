@@ -16,6 +16,11 @@ Currently all ROM versions work.
 
 **NOTE:** You can not use the LIDO or SilverLining SCSI Driver with the Plus and System 6 - It will make very odd noises and not boot.
 
+### Macintosh Portable (BlueSCSI DB25 model only)
+
+Like the Plus, the DB25 port of the Portable doesn't provide TERM POWER so make sure you use the USB connector to provide power.
+Internally, the Portable uses a custom SCSI connector so using a BlueSCSI Desktop is not possible at this point.
+
 ### SE
 
 SE's generally work though a small number of users have reported that some NCR chipsets may not work in the SE.
