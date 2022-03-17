@@ -43,14 +43,6 @@ Premade images are handy to just drop onto your SD card and go. Use [one of thes
 
 * A nice image that works with the Mac Plus with 1000 apps/games - https://archive.org/details/macpack-20210619
 
-
-### Blanks
-
-These are blank, formatted drives. If you want to install an OS or software on an empty drive, use one of these.
-
-* Preformatted HFS blank images in various sizes - https://github.com/erichelgeson/BlueSCSI/tree/main/docs/MacHD.zip
- - Unzip and rename following the naming convention above to use.
-
 ### Custom Disk Images (Advanced)
 
 This technique is useful when you would like a disk image larger than the pre-built images in the previous section.
