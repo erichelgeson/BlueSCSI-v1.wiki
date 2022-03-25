@@ -10,9 +10,7 @@ When flashing you have two options:
 
 Be sure to buy the "Clone" STLink V2 programmer - **the official STLink programmer does not work**.
 
-![stlinkgood](https://user-images.githubusercontent.com/271734/160188205-2df1b05c-1037-4a7d-bb2e-ff60ed472a38.jpg)
-![badstlink](https://user-images.githubusercontent.com/271734/160188217-fc611dbf-cbee-49bd-9ba8-a70ac16a5f38.png)
-
+![stlink](https://user-images.githubusercontent.com/271734/160190399-a3275132-822e-42ad-894b-af20bde0e57f.png)
 
 * Make sure the STLinkV2 is up to date - [Latest Firmware](https://www.st.com/en/development-tools/stsw-link007.html)
 
