@@ -27,7 +27,7 @@ Be sure to buy the "Clone" STLink V2 programmer - **the official STLink programm
 * Select the .bin file and program.
 * Move `BOOT0` jumper back to 0
 * Push the reset button on the BluePill
-* You should see the LED `PC_13` flashing indicating no SD Card detected.
+* You should see the LED `PC_13` flashing 5x indicating no SD Card detected.
 
 ### Procedure (PlatformIO)
 
