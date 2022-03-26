@@ -56,7 +56,7 @@ xPSR: 0x01000000 pc: 0x08000194 msp: 0x20000690
 ```
 * Move `BOOT0` jumper back to `0`
 * Push the reset switch on the BluePill
-* You should see the LED `PC_13` flashing indicating no SD Card detected.
+* You should see the LED `PC_13` flashing 5x indicating no SD Card detected.
 
 The following YouTube video demonstrates the steps of flashing & updating your BlueSCSI https://www.youtube.com/watch?v=bRLAOts_MTM
 
