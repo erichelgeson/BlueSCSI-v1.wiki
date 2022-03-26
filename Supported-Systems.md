@@ -2,7 +2,7 @@
 
 ## Working without issue
 
-SE/30, Classic, Classic II, Mac IIci, IIcx, IIx, Quadra 650/700/950, Color Classic, LC I/II/III, LC 475, LC 575, 6100, NeXT Cube 040, 7500/100 PPC, 7200/75 PPC, PowerBook 2400c
+SE, SE/30, Classic, Classic II, Mac IIci, IIcx, IIx, Quadra 650/700/950, Color Classic, LC I/II/III, LC 475, LC 575, 6100, NeXT Cube 040, 7500/100 PPC, 7200/75 PPC, PowerBook 2400c
 
 ## Working with caveats
 
@@ -20,10 +20,6 @@ Currently all ROM versions work.
 
 Like the Plus, the DB25 port of the Portable doesn't provide TERM POWER so make sure you use the USB connector to provide power.
 Internally, the Portable uses a custom SCSI connector so using a BlueSCSI Desktop is not possible at this point.
-
-### SE
-
-SE's generally work though a small number of users have reported that some NCR chipsets may not work in the SE.
 
 ### IIsi
 
