@@ -18,15 +18,15 @@ Currently all ROM versions work.
 
 ### Macintosh Portable (BlueSCSI DB25 model only)
 
-Like the Plus, the DB25 port of the Portable doesn't provide TERM POWER so make sure you use the USB connector to provide power.
-Internally, the Portable uses a custom SCSI connector so using a BlueSCSI Desktop is not possible at this point.
+Like the Plus, the DB25 port of the Portable doesn't provide TERMPOWER so make sure you use the USB connector to provide power.
+Internally, the Portable uses a custom SCSI connector so you must use an adapter.
 
 ### IIsi
 
 The IIsi does not provide TERM POWER. It must be powered via the Berg connector or USB on the BluePill.
 
 From the IIsi service manual:
-"The 85C80 [SCSI controller] does not provide the internal SCSI disk drive with termination power; the drive provides the termination power.”
+> "The 85C80 [SCSI controller] does not provide the internal SCSI disk drive with termination power; the drive provides the termination power.”
 
 ### PowerMacs
 
