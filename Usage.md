@@ -43,6 +43,8 @@ Premade images are handy to just drop onto your SD card and go. Use [one of thes
 
 * A nice image that works with the Mac Plus with 1000 apps/games - https://archive.org/details/macpack-20210619
 
+* Create your own custom disk images with [Disk Jockey](https://bluescsi.onegeekarmy.eu/diskjockey/)
+
 ### Custom Disk Images (Advanced)
 
 This technique is useful when you would like a disk image larger than the pre-built images in the previous section.
