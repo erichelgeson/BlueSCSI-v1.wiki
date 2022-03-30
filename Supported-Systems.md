@@ -48,7 +48,7 @@ Some users have reported issues with proper Termination, but have had success.
 
 * Kurzweil K2500 via @MkIIkeys Discord
 * Roland S-760 (tested by @bzeiss)
-* ROLAND S-750 Sampling Machine (MSX) #75
+* ROLAND S-750 Sampling Machine (MSX) [#75](https://github.com/erichelgeson/BlueSCSI/discussions/75)
 * Akai S1100 - works fine. Note that Akai S1100 has specific filesystem which you can explore only with "akaiutil" tool. Image is still same *.hda but sampler (and akaiutil) makes 60mb partitions on it (tested by @barsik44)
 
 # Amiga
