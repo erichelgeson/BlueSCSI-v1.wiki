@@ -4,7 +4,7 @@ When flashing you have two options:
 
 1. You may also flash the `.bin` file directly from [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html). Use this method if you are not a developer and just wish to get the code to the BluePill.
 
-## Using STLink v2 (preferred)
+## Using STLink v2
 
 ### Setup STLinkV2
 
