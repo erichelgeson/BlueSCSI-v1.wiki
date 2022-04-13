@@ -2,19 +2,20 @@
 
 ## Working without issue
 
-SE, SE/30, Classic, Classic II, Mac IIci, IIcx, IIx, Quadra 650/700/950, Color Classic, LC I/II/III, LC 475, LC 575, 6100, NeXT Cube 040, 7500/100 PPC, 7200/75 PPC, PowerBook 2400c
+SE, SE/30, Classic, Classic II, Mac IIci, IIcx, IIx, Quadra 650/700/950, Color Classic, LC I/II/III, LC 475, LC 575, 6100, NeXT Cube 040, 7500, 7200, PowerBook 2400c.
 
 ## Working with caveats
 
 ### Plus
 
+**NOTE:** **Use Apple SC HD Setup drivers only.** - You can not use the LIDO, SilverLining, or Drive Setup SCSI Drivers with the Plus - It will make very odd noises and not boot. 
+
 The Plus does not provide TERM POWER. It must be powered via the Berg connector or USB on the BluePill.  You can alternatively [modify your logic board by adding a diode](https://retroguy.blog/2020/01/14/booting-a-mac-plus-out-of-an-external-scsi2sd-card/) which will allow the SCSI connector to provide termination power
 
-You must also have a 1.0-c or above. A 1.0-b can be bodged to a 1.0-c.
+You must also have a 1.0-c or above. [A 1.0-b can be bodged to a 1.0-c](https://github.com/erichelgeson/BlueSCSI/blob/main/docs/1.0b-to-1.0c.adoc#bluescsi-10-b-to-10-c).
 
 Currently all ROM versions work.
 
-**NOTE:** You can not use the LIDO or SilverLining SCSI Driver with the Plus and System 6 - It will make very odd noises and not boot.
 
 ### Macintosh Portable (BlueSCSI DB25 model only)
 
