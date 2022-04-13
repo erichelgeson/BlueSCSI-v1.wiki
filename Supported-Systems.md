@@ -8,7 +8,9 @@ SE, SE/30, Classic, Classic II, Mac IIci, IIcx, IIx, Quadra 650/700/950, Color C
 
 ### Plus
 
-**NOTE:** **Use Apple SC HD Setup drivers only.** - You can not use the LIDO, SilverLining, or Drive Setup SCSI Drivers with the Plus - It will make very odd noises and not boot. 
+**NOTE:** **Use Apple SC HD Setup drivers only.**
+
+You can not use the LIDO, SilverLining, or Drive Setup SCSI Drivers with the Plus - It will make very odd noises and not boot. 
 
 The Plus does not provide TERM POWER. It must be powered via the Berg connector or USB on the BluePill.  You can alternatively [modify your logic board by adding a diode](https://retroguy.blog/2020/01/14/booting-a-mac-plus-out-of-an-external-scsi2sd-card/) which will allow the SCSI connector to provide termination power
 
