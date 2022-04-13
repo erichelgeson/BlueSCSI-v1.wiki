@@ -6,6 +6,8 @@ Apple drivers are very compatible but early versions of the Apple SC HD Setup re
 
 Using Drive Setup on OS 7.1+ is recommended for 030 machines and above.
 
+NOTE: Drive Setup drivers will not work on a Mac Plus - use Apple SC HD Setup.
+
 ## LIDO
 
 LIDO is not recommended as it affects performance, and is incompatible with the Macintosh Plus.
