@@ -1,8 +1,10 @@
 # Macintosh 
 
+There are currently no known incompatible Macintosh's.
+
 ## Working without issue
 
-SE, SE/30, Classic, Classic II, Mac IIci, IIcx, IIx, Quadra 650/700/950, Color Classic, LC I/II/III, LC 475, LC 575, 6100, NeXT Cube 040, 7500, 7200, 9600, PowerMac G3, PowerBook 2400c.
+SE, SE/30, Classic, Classic II, Mac IIci, IIcx, IIx, Quadra 650/700/950, Color Classic, LC I/II/III, LC 475, LC 575, 6100, NeXT Cube 040, 7500, 7200, 9600, PowerMac G3, PowerBook 2400c. (not exhaustive) 
 
 ## Working with caveats
 
