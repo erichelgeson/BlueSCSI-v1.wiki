@@ -4,7 +4,7 @@ The drivers you use either with a pre-made image or yourself can make all the di
 
 ### Apple SC HD Setup
 
-Apple drivers are very compatible but early versions of the Apple SC HD Setup require a patch and do a "low level" format that can take hours on a large drive. You can instead grab one of our pre-formatted blanks from the Usage page.
+Apple drivers are compatible with almost every Mac. Formatting can take hours so grab one of our pre-formatted blanks from the Usage page instead of formatting on a vintage machine. 
 
 If you are making a image to share with may different systems, this is the best choice.
 
@@ -26,4 +26,4 @@ Does work but does not seem to change any performance or compatibility over LIDO
 
 ## FWB Toolkit
 
-Incompatible with the Macitosh Plus
+Incompatible with the Macintosh Plus
