@@ -18,8 +18,6 @@ NOTE: Drive Setup drivers will not work on a Mac Plus - use Apple SC HD Setup.
 
 LIDO is not recommended as it affects performance, and is incompatible with the Macintosh Plus.
 
-A very common 3rd party formatting utility compatible with most Macintoshes. 
-
 ## Lacie
 
 Does work but does not seem to change any performance or compatibility over LIDO.
