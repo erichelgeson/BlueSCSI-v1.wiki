@@ -20,6 +20,7 @@ You must also have a 1.0-c or above. [A 1.0-b can be bodged to a 1.0-c](https://
 
 Currently all ROM versions work.
 
+Consider using [SCSI Accelerator](https://macintoshgarden.org/apps/scsi-accelerator) for almost double the SCSI performance on the Plus.
 
 ### Macintosh Portable (BlueSCSI DB25 model only)
 
