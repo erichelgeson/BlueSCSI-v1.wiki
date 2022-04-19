@@ -6,6 +6,7 @@ Simply drop a file onto a MicroSD card and be on your way.
 
 You can purchase them from an authorized seller on https://bluescsi.com or download the gerbers and [build one yourself](https://github.com/erichelgeson/BlueSCSI/blob/main/docs/build-your-own.adoc)!
 
+The latest release of BlueSCSI with update instructions can be found on the [Release](https://github.com/erichelgeson/BlueSCSI/releases) page.
 ## Help
 
 Join us in #bluescsi on the [OpenRetroSCSI Discord](https://discord.gg/GKcvtgU7P9)
