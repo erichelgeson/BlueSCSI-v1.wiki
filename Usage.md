@@ -2,7 +2,7 @@ Hard Disk image files are placed in the root directory of a `ExFat` or `FAT32` f
 
 Note: BlueSCSI images are compatible with the [RaSCSI](https://rascsi.com) and Basilisk II emulator.
 
-The naming convention is as follows (file name max 32 characters). Note you may mount multiple drives at a time to different SCSI ID's.
+The naming convention is as follows (file name max 32 characters). Note you may mount multiple images at a time to different SCSI ID's.
 
 `HDxy_512.hda`
 ```
