@@ -11,7 +11,7 @@ The latest release of BlueSCSI with update instructions can be found on the [Rel
 
 Join us in #bluescsi on the [OpenRetroSCSI Discord](https://discord.gg/GKcvtgU7P9)
 
-Documentation can be found on this wiki by using the Navigation on the right.
+Documentation can be found on this wiki by using the Navigation on the right. 👉
 
 User focused support and questions should use [Discussions](https://github.com/erichelgeson/BlueSCSI/discussions).
 
