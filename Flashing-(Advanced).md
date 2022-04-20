@@ -9,7 +9,7 @@ When flashing you have two options:
 
 1. Flash by setting up the Visual Studio Code IDE, installing the ARM toolchain and PlatformIO extensions, and re-compiling and programming. If you are a developer and plan to contribute this method is what you should use.
 
-1. You may also flash the `.bin` file directly from [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html). Use this method if you are not a developer and just wish to get the code to the BluePill.
+1. You may also flash the `.bin` file directly from [STM32 ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) (windows only) or [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) (cross platform). Use this method if you are not a developer and just wish to get the code to the BluePill.
 
 ### Using STLink v2
 
@@ -24,10 +24,10 @@ Be sure to buy the "Clone" STLink V2 programmer - **the official STLink programm
 * Connect pins `SWDIO`, `GND`, `SWCLK`, and `3.3v` from the programmer to the Blue Pill.
   * NOTE: These are not the same as Serial ports.
 
-#### Procedure (STM32CubeProgrammer)
+#### Procedure (STM32 ST-Link Utility or STM32CubeProgrammer)
 
 * Remove SD Card
-* Open STM32CubeProgrammer
+* Open STM32 ST-Link Utility or STM32CubeProgrammer
 * Move the `BOOT0` jumper (furthest from the reset button) to `1`
 * Push the reset button on the BluePill
 * Click Connect in STM32CubeProgrammer
