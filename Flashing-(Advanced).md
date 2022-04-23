@@ -18,14 +18,7 @@ When flashing you have two options:
 
 #### Setup STLinkV2
 
-Be sure to buy the "Clone" STLink V2 programmer - **the official STLink programmer does not work**.
-
-![stlink](https://user-images.githubusercontent.com/271734/160190399-a3275132-822e-42ad-894b-af20bde0e57f.png)
-
-* Make sure the STLinkV2 is up to date - [Latest Firmware](https://www.st.com/en/development-tools/stsw-link007.html)
-
-* Connect pins `SWDIO`, `GND`, `SWCLK`, and `3.3v` from the programmer to the Blue Pill.
-  * NOTE: These are not the same as Serial ports.
+See [STLink Setup](https://github.com/erichelgeson/BlueSCSI/wiki/ST-Link-Setup)
 
 #### Procedure (STM32 ST-Link Utility or STM32CubeProgrammer)
 
