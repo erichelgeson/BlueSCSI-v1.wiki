@@ -1,7 +1,10 @@
-# These options are for developers and advanced users!
+# These options are for developers!
 
-**If you are an end user please use the [BlueSCSI-Updater](https://github.com/erichelgeson/BlueSCSI-Updater/)**
+**If you are user please use the [BlueSCSI-Updater](https://github.com/erichelgeson/BlueSCSI-Updater/)**
 
+**If you are user please use the [BlueSCSI-Updater](https://github.com/erichelgeson/BlueSCSI-Updater/)**
+
+**If you are user please use the [BlueSCSI-Updater](https://github.com/erichelgeson/BlueSCSI-Updater/)**
 
 
 
