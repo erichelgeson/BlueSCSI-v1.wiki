@@ -10,9 +10,9 @@
 
 When flashing you have two options:
 
-1. Flash by setting up the Visual Studio Code IDE, installing the ARM toolchain and PlatformIO extensions, and re-compiling and programming. If you are a developer and plan to contribute this method is what you should use.
+1. Flash by setting up the Visual Studio Code IDE, installing the ARM toolchain and PlatformIO extensions, and re-compiling and programming. **If you are a developer and plan to contribute this method is what you should use.**
 
-1. You may also flash the `.bin` file directly from [STM32 ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) (windows only) or [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) (cross platform). Use this method if you are not a developer and just wish to get the code to the BluePill.
+1. You may also flash the `.bin` file directly from [STM32 ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) (windows only) or [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) (cross platform). **Use this method if you are not a developer and just wish to get the code to the BluePill - and for some reason don't/can't use the BlueSCSI Updater.**
 
 ### Using STLink v2
 
@@ -22,15 +22,25 @@ See [STLink Setup](https://github.com/erichelgeson/BlueSCSI/wiki/ST-Link-Setup)
 
 #### Procedure (STM32 ST-Link Utility or STM32CubeProgrammer)
 
+* Grab the latest bin file from the [Releases](https://github.com/erichelgeson/BlueSCSI/releases) page.
 * Remove SD Card
 * Open STM32 ST-Link Utility or STM32CubeProgrammer
 * Move the `BOOT0` jumper (furthest from the reset button) to `1`
-* Push the reset button on the BluePill
-* Click Connect in STM32CubeProgrammer
-* Select the .bin file and program.
-* Move `BOOT0` jumper back to 0
-* Push the reset button on the BluePill
+* Connect the BluePill to the STLink
+* Press & release the reset button on the BluePill
+* Click Connect in STM32 ST-Link Utility or STM32CubeProgrammer
+* STM32CubeProgrammer - Goto the `Erasing & Programming` tab on the Left.
+  - File Path: Select the bin file from Step 1
+  - Start Address: `0x08000000`
+  - Checked: Verify programming & Run after Programming
+  - Click Start Programming 
+
+![image](https://user-images.githubusercontent.com/271734/164993835-5ee64189-1125-4cff-a625-414e53bc03c0.png)
+  
+* After programmed - move `BOOT0` jumper back to `0`
+* Press & release the reset button on the BluePill
 * You should see the LED `PC_13` flashing 5x indicating no SD Card detected.
+* Disconnect the BluePill from the STlink - It's ready to go!
 
 #### Procedure (PlatformIO)
 
