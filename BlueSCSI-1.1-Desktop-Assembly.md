@@ -30,7 +30,9 @@ None yet
 
 2. Solder the 2 diode to the board, ensure it is as flush with the PCB as possible.  Trim the excess legs
 
-3. Solder on the resistor nets ensuring correct placement and orientation
+3. Solder on the resistor nets ensuring correct placement and orientation.
+
+* Note: Pin 1 on the resistor nets is denoted with a dot. That must line up with the square silk screen on the board denoting pin 1.
 
 4. Solder on the Termination Jumpers & place the jumpers on to enable Termination
 5. Solder on the berg connector. Only needed if your machine does not supply enough power via the SCSI bus, but recommended to solder on if you have the connector
