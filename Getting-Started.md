@@ -36,7 +36,7 @@ Oh no! If you purchased from someone that is not listed on https://scsi.blue the
 
 Premade images are great for getting started - just drop the file on your SD Card with the correct name and you're all set.
 
-Go here to checkout our [premade images](https://github.com/erichelgeson/BlueSCSI/wiki/Usage#premade-images).
+Go here to checkout our [premade images](https://github.com/erichelgeson/BlueSCSI/wiki/Using-BlueSCSI#premade-images).
 
 Now that you're up and running you'll probably want to [load some software on your image](https://github.com/erichelgeson/BlueSCSI/wiki/Transferring-files-(Mac)).
 
@@ -44,6 +44,6 @@ If you're having trouble check out the [troubleshooting guide](https://github.co
 
 ### Blank Image
 
-If you want the full vintage experience of installing and configuring your OS this you're in the right place. You can grab [pre-formatted blank images here](https://github.com/erichelgeson/BlueSCSI/wiki/Usage#blanks) and drop them on your SD card. Note any blank file will work, these are just pre-formatted HFS and ready to install.
+If you want the full vintage experience of installing and configuring your OS this you're in the right place. You can grab [pre-formatted blank images here](https://github.com/erichelgeson/BlueSCSI/wiki/Using-BlueSCSI#blanks) and drop them on your SD card. Note any blank file will work, these are just pre-formatted HFS and ready to install.
 
 Now that you're up and running you'll probably want to [load some software on your image](https://github.com/erichelgeson/BlueSCSI/wiki/Transferring-files-(Mac)).
