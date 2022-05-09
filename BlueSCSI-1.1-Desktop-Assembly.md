@@ -37,7 +37,10 @@ None yet
 6. Solder the 50 Pin headers on.
    * Note Pin 1 and Box header on the silk screen.
 
-7. Optional - solder on resistors for the LED for both power and activity.  Note, resistors may be a tight fit depending on what size you have.  Bend leg under the resistor if needed
+7. Optional - solder on resistors for the LED for both power and activity.  
+
+   * Note, resistors may be a tight fit if you use a resistor greater then 1/8w size.  Bend leg under the resistor if needed.
+   * Note, resistors have no polarity so can't be installed backwards - if you put them both the same way it looks a bit neater. 
 
 8. Optional - Solder on 2 pin headers for the LED
    * Careful not to burn yourself. You can use the termination jumpers to hold the header in place while soldering.  Just make sure to not leave them on the LED pins!
