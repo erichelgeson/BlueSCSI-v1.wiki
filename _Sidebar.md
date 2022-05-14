@@ -2,7 +2,7 @@
 * [Home](/erichelgeson/BlueSCSI/wiki)
 * [**Getting Started**](https://github.com/erichelgeson/BlueSCSI/wiki/Getting-Started)
   * [Assembly](https://github.com/erichelgeson/BlueSCSI/wiki/Assembly)
-  * [Usage](https://github.com/erichelgeson/BlueSCSI/wiki/Using-BlueSCSI)
+  * [Usage](https://github.com/erichelgeson/BlueSCSI/wiki/Usage)
   * [3D Cases](https://github.com/erichelgeson/BlueSCSI/wiki/3D-Cases)
   * [Performance](https://github.com/erichelgeson/BlueSCSI/wiki/Performance)
   * [Supported Systems](https://github.com/erichelgeson/BlueSCSI/wiki/Supported-Systems)
