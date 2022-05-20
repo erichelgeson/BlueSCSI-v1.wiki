@@ -1,4 +1,4 @@
-**This is for version 1.0-a/b/c. **Version 1.1 has dedicated pins.
+**This is for version 1.0-a/b/c.** Version 1.1 has dedicated pins.
 
 # Power
 
