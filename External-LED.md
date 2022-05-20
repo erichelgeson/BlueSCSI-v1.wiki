@@ -8,13 +8,13 @@ Connect a LED to 5v with a resistor rated for your LED.
 
 There are a few options, but none would be considered easy.
 
-## Remove existing LED
-
-Remove the existing PC13 led and solder on your own.
-
 ## Use the latest firmware Directly connect to `PA0`
 
 If you are on the latest firmware you can use the same pin, `PA0` as 1.1 does, you will have to solder it yourself.
+
+## Remove existing LED
+
+Remove the existing PC13 led and solder on your own, not recommended, but works.
 
 # Recommend LED and Resistors
 
