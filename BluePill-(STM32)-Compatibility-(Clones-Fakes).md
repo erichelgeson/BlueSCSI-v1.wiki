@@ -1,5 +1,7 @@
 BlueSCSI has worked with ALL (yes all) Clones, Fakes, etc of the STM32F103C chip.
 
+### Clones
+
 This includes clones such as:
 
 * CH32F103C
@@ -7,6 +9,8 @@ This includes clones such as:
 * APM32F103C - Requires clock to be set at 96MHz
 
 In fact they can be slightly faster.
+
+### Fakes
 
 "Fake" (labeled STM32F103C but are not from STM (almost all on the market) work just fine as well.
 
