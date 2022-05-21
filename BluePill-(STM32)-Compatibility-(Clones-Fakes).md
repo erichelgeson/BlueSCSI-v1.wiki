@@ -4,8 +4,9 @@ This includes clones such as:
 
 * CH32F103C
 * CKS32F103C
+* APM32F103C - Requires clock to be set at 96MHz
 
-In fact CH32/CKS32 can be slightly faster.
+In fact they can be slightly faster.
 
 "Fake" (labeled STM32F103C but are not from STM (almost all on the market) work just fine as well.
 
