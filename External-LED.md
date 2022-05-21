@@ -10,11 +10,11 @@ Connect a LED to 5v with a resistor rated for your LED.
 
 ## Activity
 
-There are a few options, but none would be considered easy.
+There are a few options which require soldering.
 
-### Use the latest firmware & directly connect to `PA0`
+### Use the latest firmware & connect to `PA0`
 
-If you are on the latest firmware you can use the same pin, `PA0` as 1.1 does, you will have to solder it yourself.
+If you are on the latest firmware you can use the same pin, `PA0` as 1.1 does, you will have to solder it yourself. Remember to add an appropriate resistor between 300-500ohms.
 
 ### Remove existing LED
 
