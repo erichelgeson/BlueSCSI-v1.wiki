@@ -73,7 +73,7 @@ Amiga 500 with an A590 running Workbench 1.3. - Only sees drives as 500mb, possi
 # PC
 
 ## Working
-
+* Initio INI-9100UW SCSI controller (tested by gammy)
 * Adaptec AHA-1540/42CP SCSI controller (tested by Deksor)
 * Adaptec AHA-2940UW SCSI controller (tested by Deksor)
 * Kouwell KW-801V75 SCSI controller (tested by Deksor)
