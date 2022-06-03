@@ -12,15 +12,15 @@ SE, SE/30, Classic, Classic II, Mac IIci, IIcx, IIx, Quadra 650/700/950, Color C
 
 **NOTE:** **Use Apple SC HD Setup drivers only.**
 
+Consider using [SCSI Accelerator](https://macintoshgarden.org/apps/scsi-accelerator) for almost double the SCSI performance on the Plus.
+
 You can not use the LIDO, SilverLining, or Drive Setup SCSI Drivers with the Plus - It will make very odd noises and not boot. 
 
 The Plus does not provide TERM POWER. It must be powered via the Berg connector or USB on the BluePill.  You can alternatively [modify your logic board by adding a diode](https://retroguy.blog/2020/01/14/booting-a-mac-plus-out-of-an-external-scsi2sd-card/) which will allow the SCSI connector to provide termination power
 
 You must also have a 1.0-c or above. [A 1.0-b can be bodged to a 1.0-c](https://github.com/erichelgeson/BlueSCSI/blob/main/docs/1.0b-to-1.0c.adoc#bluescsi-10-b-to-10-c).
 
-Currently all ROM versions work.
-
-Consider using [SCSI Accelerator](https://macintoshgarden.org/apps/scsi-accelerator) for almost double the SCSI performance on the Plus.
+All Mac Plus ROM versions work.
 
 ### Macintosh Portable (BlueSCSI DB25 model only)
 
