@@ -32,7 +32,7 @@ If you're having trouble check out the [troubleshooting guide](https://github.co
 
 Oh no! If you purchased from someone that is not listed on https://scsi.blue they are not supporting the project and are violating the non-commercial license of this project. Please let us know.
 
-### Premade Image
+### Premade & Blank Images
 
 Premade images are great for getting started - just drop the file on your SD Card with the correct name and you're all set.
 
@@ -42,8 +42,8 @@ Now that you're up and running you'll probably want to [load some software on yo
 
 If you're having trouble check out the [troubleshooting guide](https://github.com/erichelgeson/BlueSCSI/wiki/Troubleshooting)
 
-### Blank Image
-
 If you want the full vintage experience of installing and configuring your OS this you're in the right place. You can grab [pre-formatted blank images here](https://github.com/erichelgeson/BlueSCSI/wiki/Usage#premade-images) and drop them on your SD card. Note any blank file will work, these are just pre-formatted HFS and ready to install.
+
+[Disk Jockey](https://bluescsi.onegeekarmy.eu/diskjockey/) is an app for modern macs that allow you to create properly formatted blank disk images. 
 
 Now that you're up and running you'll probably want to [load some software on your image](https://github.com/erichelgeson/BlueSCSI/wiki/Transferring-files-(Mac)).
