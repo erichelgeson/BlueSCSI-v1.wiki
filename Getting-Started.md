@@ -36,7 +36,7 @@ Oh no! If you purchased from someone that is not listed on https://scsi.blue the
 
 Premade images are great for getting started - just drop the file on your SD Card with the correct name and you're all set.
 
-Go here to checkout our [premade images](https://github.com/erichelgeson/BlueSCSI/wiki/Using-BlueSCSI#premade-images).
+Go here to checkout our [premade images](https://github.com/erichelgeson/BlueSCSI/wiki/Usage#premade-images).
 
 Now that you're up and running you'll probably want to [load some software on your image](https://github.com/erichelgeson/BlueSCSI/wiki/Transferring-files-(Mac)).
 
