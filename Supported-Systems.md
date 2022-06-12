@@ -70,6 +70,25 @@ Amiga 500 with an A590 running Workbench 1.3. - Only sees drives as 500mb, possi
 
 * Amiga 2500UX with an A2091 SCSI card - Sees drive, but throws error.
 
+# SGI
+Short test: partitioned, formated and mounted drive. Copied files, umounted and remounted. Verified contents and able to execute binaries from BlueSCSI. Tested on external BUS.
+
+## Working
+
+* O2 (tested by @jgilje)
+* Octane (tested by @jgilje)
+
+## Not working
+
+* Indy
+
+# Sun
+Tested similar as for SGI.
+
+## Working
+
+* Ultra60 (tested by @jgilje)
+
 # PC
 
 ## Working
