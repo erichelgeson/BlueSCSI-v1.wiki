@@ -91,10 +91,15 @@ Tested similar as for SGI.
 
 * Ultra60 (tested by @jgilje)
 
+## Not Working
+
+* IPX (`v1.1-20220404`): Images detected by OpenBoot's `probe-scsi`, but shows up on all LUNs; SunOS does not detect the drive (tested by @gammy)
+* SPARCstation 10: Same state as IPX (tested by @gammy)
+
 # PC
 
 ## Working
-* Initio INI-9100UW SCSI controller (tested by gammy)
+* Initio INI-9100UW SCSI controller (tested by @gammy)
 * Adaptec AHA-1540/42CP SCSI controller (tested by Deksor)
 * Adaptec AHA-2940UW SCSI controller (tested by Deksor)
 * Kouwell KW-801V75 SCSI controller (tested by Deksor)
