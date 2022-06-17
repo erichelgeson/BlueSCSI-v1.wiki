@@ -1,6 +1,6 @@
 # Macintosh 
 
-There are currently no known incompatible Macintosh's.
+All Macintosh's are compatible.
 
 ## Working without issue
 
@@ -48,7 +48,9 @@ The external SCSI port on PowerBooks do not provide TERMPOWER. It must be powere
 
 Some users have reported issues with proper Termination, but have had success.
 
-# Samplers 
+# Samplers
+
+Currently none of the core developers have samplers to test with so these are reported by the community.
 
 ## Working
 
