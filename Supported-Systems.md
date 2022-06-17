@@ -93,8 +93,10 @@ Tested similar as for SGI.
 
 ## Not Working
 
-* IPX (`v1.1-20220404`): Images detected by OpenBoot's `probe-scsi`, but shows up on all LUNs; SunOS does not detect the drive (tested by @gammy)
-* SPARCstation 10: Same state as IPX (tested by @gammy)
+Tested with `v1.1-SNAPSHOT-20220617`:
+
+* SPARCstation IPX : Detected by `probe-scsi` in OpenBoot, but all other operations fail (tested by @gammy)
+* SPARCstation 10: Same IPX (tested by @gammy)
 
 # PC
 
