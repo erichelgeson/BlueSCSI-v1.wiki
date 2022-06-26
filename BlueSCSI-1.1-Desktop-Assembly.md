@@ -65,6 +65,8 @@ None yet
    * **NOTE:** Consider adding headers to the board if you would like to have the BluePill removable.
 
 ![image](https://user-images.githubusercontent.com/79212210/175832300-a9e7368d-b478-4b2a-a02f-cff21ec4d39d.png)
+![image](https://user-images.githubusercontent.com/79212210/175832678-aa480b4c-d07e-4a26-92ef-35ca5da649a0.png)
+
 
 10. Place the BlueSCSI in the case.
 11. [Configure it](https://github.com/erichelgeson/BlueSCSI/wiki/Usage)
