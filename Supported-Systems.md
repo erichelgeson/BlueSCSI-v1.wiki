@@ -56,7 +56,7 @@ Currently none of the core developers have samplers to test with so these are re
 
 ### Akai
 
-* S1100 - works fine. Note that Akai S1100 has specific filesystem which you can explore only with "akaiutil" tool. Image is still same *.hda but sampler (and akaiutil) makes 60mb partitions on it (tested by @barsik44)
+* S1100 - works fine. Note that Akai S1100 has specific filesystem which you can explore only with "[akaitutil](https://sourceforge.net/projects/akaiutil/)" tool. Image is still same *.hda but sampler (and akaiutil) makes 60mb partitions on it (tested by @barsik44)
 * S3000XL (tested by Mirosław Dmitruk) - both regular device images and CD ISO images can be used. The CD ISOs are read-only.
 
 ### E-Mu
