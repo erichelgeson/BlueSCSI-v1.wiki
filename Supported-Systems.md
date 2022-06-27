@@ -63,6 +63,7 @@ Currently none of the core developers have samplers to test with so these are re
 * ESI-4000 (tested by Mirosław Dmitruk) - both regular device images and CD ISO images can be used. The CD ISOs are read-only.
 
 ### Kurzweil
+* K2000 (tested by Fabrizio Airola)
 * K2500 (via @MkIIkeys Discord)
 
 ### Roland
