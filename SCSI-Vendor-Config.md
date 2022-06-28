@@ -1,4 +1,4 @@
-By default the BlueSCSI is detected as a `QUANTUM FIREBALL0 1.0` - which is great for Vintage Mac computers.
+By default the BlueSCSI is detected as a `QUANTUM BLUESCSI F1 1.0` - which is great for Vintage Mac computers.
 
 If you wish to override this you can place a text file on the root of the SD Card named `scsi-config.txt` with three lines each ending with a new line:
 
