@@ -124,7 +124,7 @@ Currently none of the core developers have Amiga machines to test with so these 
 
 ## Working
 
-Amiga 500 with an A590 running Workbench 1.3. - Only sees drives as 500mb, possibly a WB1.3 thing
+* Amiga 500 with an A590 running Workbench 1.3. - Only sees drives as 500mb, possibly a WB1.3 thing
 
 
 ## Not working 
