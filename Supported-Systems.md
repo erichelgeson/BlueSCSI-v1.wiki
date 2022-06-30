@@ -37,6 +37,7 @@ BlueSCSI has been thoroughly tested on the following machines, and works with ma
 ### Power Macintosh
 
 You must be on version `v1.0-20210410` or later.
+
 It is recommended to use the Berg or external power to drive the BlueSCSI when using PowerPC machines. The TERM POWER is not on the same 5v and may dip causing issues.
 
 * Power Macintosh 6100
