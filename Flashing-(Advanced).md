@@ -1,4 +1,4 @@
-# ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+)  This page is for developers ONLY! ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+)
+# This page is for developers ONLY!
 
 ## **If you're a User, CLICK HERE: [BlueSCSI-Updater](https://github.com/erichelgeson/BlueSCSI-Updater/)**
 _(DO NOT follow the content below if you are a user!)_
