@@ -8,6 +8,7 @@ BlueSCSI has been thoroughly tested on the following machines, and works with ma
 
 ### Compact / All-In-One
 
+* Plus[*](https://github.com/erichelgeson/BlueSCSI/wiki/Supported-Systems#plus)
 * SE
 * SE/30
 * Classic
@@ -19,6 +20,7 @@ BlueSCSI has been thoroughly tested on the following machines, and works with ma
 * IIx
 * IIcx
 * IIci
+* IIsi[*](https://github.com/erichelgeson/BlueSCSI/wiki/Supported-Systems#macintosh-iisi)
 
 ### LC
 
@@ -50,6 +52,8 @@ It is recommended to use the Berg or external power to drive the BlueSCSI when u
 
 The external SCSI port on PowerBooks does not provide TERM POWER. The BlueSCSI must be powered via the Berg connector or USB on the BluePill.
 
+* PowerBook 520/540
+* PowerBook 165/170
 * PowerBook 2400
 * PowerBook 3400
 * PowerBook 5300
