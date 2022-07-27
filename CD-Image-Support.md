@@ -16,6 +16,8 @@ Files must be named with `CD` instead of `HD` - you may leave off the block size
 
 ### Apple Legacy Recovery CD
 
+Bootable System folder is 7.6
+
 * https://macintoshgarden.org/apps/apple-legacy-software-recovery-cd (#1)
   - Contains installers from System 6 to 7.6
 
