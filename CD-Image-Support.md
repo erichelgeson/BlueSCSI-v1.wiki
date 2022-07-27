@@ -21,13 +21,33 @@ Bootable System folder is 7.6
 * https://macintoshgarden.org/apps/apple-legacy-software-recovery-cd (#1)
   - Contains installers from System 6 to 7.6
 
+### 7.1
+
+Need a good copy
+
+### 7.5
+
+Need a good copy
+
 ### Mac OS 8.0
 
-None
+Need a good copy
 
 ### Mac OS 8.1
 
 * 8.1 https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB
+
+### Mac OS 8.5
+
+Need a good copy
+
+### Mac OS 8.6
+
+* 8.6 https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB
+
+### Mac OS 9
+
+Need a good copy
 
 ### Mac OS 9.2.2
 
