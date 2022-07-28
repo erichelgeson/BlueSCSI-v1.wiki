@@ -1,4 +1,4 @@
-** This is no longer necessary with the addition of [CD Image Support](https://github.com/erichelgeson/BlueSCSI/wiki/CD-Image-Support)
+** This is no longer necessary with the addition of [CD Image Support](https://github.com/erichelgeson/BlueSCSI/wiki/CD-Image-Support) **
 
 Even though BlueSCSI currently does not support CD rom images you can modify your image to work with BlueSCSI! Note this likely not work for every image.
 
