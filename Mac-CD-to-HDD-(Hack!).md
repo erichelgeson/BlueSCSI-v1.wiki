@@ -1,4 +1,4 @@
-**Written from memory - will validate later**
+** This is no longer necessary with the addition of [CD Image Support](https://github.com/erichelgeson/BlueSCSI/wiki/CD-Image-Support)
 
 Even though BlueSCSI currently does not support CD rom images you can modify your image to work with BlueSCSI! Note this likely not work for every image.
 
@@ -6,7 +6,7 @@ Even though BlueSCSI currently does not support CD rom images you can modify you
 
 Put the CD Image on your SD card and name it like you would a HDD - eg `HD30_512-AUX3-Installer.hda` 
 
-2. Aquire SilverLining
+2. Acquire SilverLining
 
 Use your favorite method of getting software to your vintage mac and put Silver Lining on it.
 
