@@ -1,6 +1,4 @@
-# WORK IN PROGRESS DOCS FOR PENDING FEATURE
-
-SCSI CD Support was added in BlueSCSI version {{future}}.
+SCSI CD Support is currently in the Optical Beta release https://github.com/erichelgeson/BlueSCSI/releases/tag/v1.1-JOKKER-OPTICAL-20220705
 
 ## Usage
 
