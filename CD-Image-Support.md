@@ -29,7 +29,7 @@ Need a good copy
 
 ### 7.6.1 
 
-Need a good copy
+* 7.6.1 https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB
 
 ### Mac OS 8.0
 
