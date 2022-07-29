@@ -29,7 +29,7 @@ Need a good copy
 
 ### 7.6.1 
 
-* 7.6.1 http://www.mediafire.com/download/8ffnv9rqdmkgaaw/Mac_OS_7.6.1.iso
+Need a good copy
 
 ### Mac OS 8.0
 
