@@ -63,6 +63,10 @@ Need a good copy
 
 ## Bad Images
 
-* https://macintoshgarden.org/apps/mac-os-85-851-update #1 f5bc235cbecc1fb246d32bc8a3a93bb4 & #8 6b339886a3f22a341e48794ea354eef7
+* https://macintoshgarden.org/apps/mac-os-85-851-update 
+  - #1 f5bc235cbecc1fb246d32bc8a3a93bb4
+  - #8 6b339886a3f22a341e48794ea354eef7
 
-* https://macintoshgarden.org/apps/macintosh-system-81-mac-os-81 #1 8c1f1f66e7e5d3f61363a35de0eb7350 & #10 ae6d79a3788c1a2b634277ff7161a469
+* https://macintoshgarden.org/apps/macintosh-system-81-mac-os-81
+  - #1 8c1f1f66e7e5d3f61363a35de0eb7350
+  - #10 ae6d79a3788c1a2b634277ff7161a469
