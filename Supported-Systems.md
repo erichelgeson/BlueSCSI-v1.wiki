@@ -117,6 +117,7 @@ Currently none of the core developers have samplers to test with so these are re
 ### Kurzweil
 * K2000 (tested by Fabrizio Airola)
 * K2500 (via @MkIIkeys Discord)
+* K2600 (via [manpaz](https://github.com/manpaz) [here](https://github.com/erichelgeson/BlueSCSI/discussions/155))
 
 ### Roland
 * S-750 Sampling Machine (MSX) [#75](https://github.com/erichelgeson/BlueSCSI/discussions/75)
