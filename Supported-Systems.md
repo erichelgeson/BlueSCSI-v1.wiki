@@ -112,6 +112,7 @@ Currently none of the core developers have samplers to test with so these are re
 * S3000XL (tested by Mirosław Dmitruk) - both regular device images and CD ISO images can be used. The CD ISOs are read-only.
 
 ### E-Mu
+* ESI-32 (tested by Jiri Vermirovsky)
 * ESI-4000 (tested by Mirosław Dmitruk) - both regular device images and CD ISO images can be used. The CD ISOs are read-only.
 
 ### Kurzweil
