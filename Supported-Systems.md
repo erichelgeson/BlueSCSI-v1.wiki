@@ -102,7 +102,7 @@ Some users have reported issues with proper termination, but have had success.
 
 # Samplers
 
-Currently none of the core developers have samplers to test with so these are reported by the community.
+These results are reported by the community. If your BlueSCSI works in a sampler unlisted here, please report it!
 
 ## Working
 
