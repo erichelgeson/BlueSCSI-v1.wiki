@@ -108,7 +108,7 @@ Currently none of the core developers have samplers to test with so these are re
 
 ### Akai
 
-* S1100 - works fine. Note that Akai S1100 has specific filesystem which you can explore only with "[akaitutil](https://sourceforge.net/projects/akaiutil/)" tool. Image is still same *.hda but sampler (and akaiutil) makes 60mb partitions on it (tested by @barsik44)
+* S1100 (tested by @barsik44) - Note that Akai S1100 has specific filesystem which you can explore only with "[akaitutil](https://sourceforge.net/projects/akaiutil/)" tool. Image is still same *.hda but sampler (and akaiutil) makes 60mb partitions on it 
 * S3000XL (tested by Mirosław Dmitruk) - both regular device images and CD ISO images can be used. The CD ISOs are read-only.
 
 ### E-Mu
@@ -118,11 +118,11 @@ Currently none of the core developers have samplers to test with so these are re
 
 ### Kurzweil
 * K2000 (tested by Fabrizio Airola)
-* K2500 (via @MkIIkeys Discord)
-* K2600 (via [manpaz](https://github.com/manpaz) [here](https://github.com/erichelgeson/BlueSCSI/discussions/155))
+* K2500 (tested by @MkIIkeys Discord)
+* K2600 (tested by [manpaz](https://github.com/manpaz) [here](https://github.com/erichelgeson/BlueSCSI/discussions/155))
 
 ### Roland
-* S-750 Sampling Machine (MSX) [#75](https://github.com/erichelgeson/BlueSCSI/discussions/75)
+* S-750 Sampling Machine (tested by MSX) [#75](https://github.com/erichelgeson/BlueSCSI/discussions/75)
 * S-760 (tested by @bzeiss)
 
 ### Yamaha
