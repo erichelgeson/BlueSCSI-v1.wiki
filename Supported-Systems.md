@@ -112,6 +112,7 @@ Currently none of the core developers have samplers to test with so these are re
 * S3000XL (tested by Mirosław Dmitruk) - both regular device images and CD ISO images can be used. The CD ISOs are read-only.
 
 ### E-Mu
+* E5000 Ultra (tested by Jiri Vermirovsky)
 * ESI-32 (tested by Jiri Vermirovsky)
 * ESI-4000 (tested by Mirosław Dmitruk) - both regular device images and CD ISO images can be used. The CD ISOs are read-only.
 
@@ -123,6 +124,9 @@ Currently none of the core developers have samplers to test with so these are re
 ### Roland
 * S-750 Sampling Machine (MSX) [#75](https://github.com/erichelgeson/BlueSCSI/discussions/75)
 * S-760 (tested by @bzeiss)
+
+### Yamaha
+* A3000 (tested by Jiri Vermirovsky) - Note that the A3000 is known for its slow SCSI operation in general.
 
 # Amiga
 
