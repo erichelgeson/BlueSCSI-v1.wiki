@@ -15,7 +15,7 @@ Verify you have all the components
 * Berg connector
 * 2x 2 pin headers with jumpers
 * 2x 2 pin headers for LEDs (optional)
-* 2x resistors for LEDs (optional)
+* 2x 330ohm 1/8w resistors for LEDs (optional)
 * 3d printed bracket
 
 # Videos
