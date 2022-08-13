@@ -127,7 +127,7 @@ These results are reported by the community. If your BlueSCSI works in a sampler
 
 ### Yamaha
 * A3000 (tested by Jiri Vermirovsky) - Note that the A3000 is known for its slow SCSI operation in general.
-Using the A3000, a disk can be split in up to 8 partitions and then formatted. A3000 v2 supports 8 partitions of up to 1GB each (the disk image must therefore be 8GB or more). To be confirmed: A3000 v1 supports 8 partitions of up to 512 MB each.
+Using the A3000, a disk can be split in up to 8 partitions and then formatted.  A3000 v2 supports 8 partitions of up to 1GB each (the disk image must therefore be 8GB or more). To be confirmed: A3000 v1 supports 8 partitions of up to 512 MB each.
 
 # Amiga
 
