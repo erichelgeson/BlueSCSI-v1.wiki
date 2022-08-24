@@ -90,6 +90,33 @@ xPSR: 0x01000000 pc: 0x08000194 msp: 0x20000690
 The following YouTube video demonstrates the steps of flashing & updating your BlueSCSI https://www.youtube.com/watch?v=bRLAOts_MTM
 
 
+### Option 2.5: Hardcore command line only
+If you don't want to rebuild on Linux, you can use the st-flash utility. YOU MUST HAVE THE BOOT 0 JUMPER SET TO 1 for this procedure.
+
+To install:
+
+```
+ cd ~
+ git clone https://github.com/stlink-org/stlink
+ cd stlink
+ cmake .
+ make
+ sudo make install
+ sudo cp config/udev/rules.d/49-stlink* /etc/udev/rules.d
+ sudo udevadm control --reload-rules
+ sudo udevadm trigger
+```
+
+To flash:
+
+```
+  st-info --probe
+  # should return with something meaningful
+  st-flash --reset write ./firmware.bin 0x08000000
+  # You should see "Flash written and verified! jolly good!"
+  # You can ignore a warning about NRST not being connected, if you get that.
+```
+
 ### Trouble Shooting
 
 Move the jumper furthest away from the `RESET` switch to 1. Reset and try to program again.
