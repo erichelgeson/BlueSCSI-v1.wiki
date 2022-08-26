@@ -14,6 +14,7 @@
   * [SD Card Compatibility](https://github.com/erichelgeson/BlueSCSI/wiki/SD-Cards)
   * [Termination](https://github.com/erichelgeson/BlueSCSI/wiki/Termination)
 * Advanced
+  * [Image Sets](https://github.com/erichelgeson/BlueSCSI/wiki/Image-Sets)
   * [SCSI Vendor Config](https://github.com/erichelgeson/BlueSCSI/wiki/SCSI-Vendor-Config)
   * [Flashing](https://github.com/erichelgeson/BlueSCSI/wiki/Flashing)
   * [BluePills](https://github.com/erichelgeson/BlueSCSI/wiki/BluePill-(STM32)-Compatibility-(Clones-Fakes))
