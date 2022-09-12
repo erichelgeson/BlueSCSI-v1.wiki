@@ -15,4 +15,4 @@ If an ID conflicts, the last one wins. Order is `ImageSetN`, then `ImageSetAll`.
 
 This feature does not exist in any currently shipping BlueSCSI Hardware, it will be added to a future version.
 
-You can add this to any BlueSCSI 1.0-a -> 1.1-a with `PA1`, `BA1`, and Ground to an 3x2 block headers. Future versions of BlueSCSI will have header or jumpers (or both) on the board.
+You can add this to any BlueSCSI 1.0-a -> 1.1-a with `PA1`, `PB1`, and Ground to an 3x2 block headers. Future versions of BlueSCSI will have header or jumpers (or both) on the board.
