@@ -10,7 +10,7 @@ Files must be named with `CD` instead of `HD` - you may leave off the block size
 
 `.iso`, `.bin`, most `.toast`
 
-## Know good Macintosh Bootable images
+## Known good Macintosh Bootable images
 
 ### Apple Legacy Recovery CD
 
