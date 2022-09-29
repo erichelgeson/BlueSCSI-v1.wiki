@@ -32,6 +32,7 @@ BlueSCSI has been thoroughly tested on the following machines, and works with ma
 
 ### Quadra
 
+* Quadra 610
 * Quadra 650
 * Quadra 700
 * Quadra 950
