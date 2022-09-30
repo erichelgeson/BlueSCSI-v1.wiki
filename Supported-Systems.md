@@ -101,6 +101,13 @@ The external SCSI port on PowerBooks does not provide TERM POWER. The BlueSCSI m
 
 Some users have reported issues with proper termination, but have had success.
 
+# Apple II
+
+## Working
+
+* Apple II High Speed SCSI Card (Sandwich II) - Does not provide TERMPOWER so power via USB.
+* A2SCSI - SCSI Card for Apple II IIgs IIe II+ (GGLabs)
+
 # Samplers
 
 These results are reported by the community. If your BlueSCSI works in a sampler unlisted here, please report it!
