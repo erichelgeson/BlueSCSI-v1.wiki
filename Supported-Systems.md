@@ -132,6 +132,7 @@ These results are reported by the community. If your BlueSCSI works in a sampler
 ### Roland
 * S-750 Sampling Machine (tested by MSX) [#75](https://github.com/erichelgeson/BlueSCSI/discussions/75)
 * S-760 (tested by @bzeiss)
+* XV-5080 (tested by @manpaz) [#178](https://github.com/erichelgeson/BlueSCSI/discussions/178)
 
 ### Yamaha
 * A3000 (tested by Jiri Vermirovsky) - Note that the A3000 is known for its slow SCSI operation in general.  
