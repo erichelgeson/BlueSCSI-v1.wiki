@@ -124,15 +124,18 @@ These results are reported by the community. If your BlueSCSI works in a sampler
 * ESI-32 (tested by Jiri Vermirovsky)
 * ESI-4000 (tested by Mirosław Dmitruk) - both regular device images and CD ISO images can be used. The CD ISOs are read-only.
 
+### Korg
+* Triton (tested by [manpaz](https://github.com/manpaz)) [#169](https://github.com/erichelgeson/BlueSCSI/discussions/169)
+
 ### Kurzweil
 * K2000 (tested by Fabrizio Airola)
 * K2500 (tested by @MkIIkeys Discord)
-* K2600 (tested by [manpaz](https://github.com/manpaz) [here](https://github.com/erichelgeson/BlueSCSI/discussions/155))
+* K2600 (tested by [manpaz](https://github.com/manpaz)) [#155](https://github.com/erichelgeson/BlueSCSI/discussions/155)
 
 ### Roland
 * S-750 Sampling Machine (tested by MSX) [#75](https://github.com/erichelgeson/BlueSCSI/discussions/75)
 * S-760 (tested by @bzeiss)
-* XV-5080 (tested by @manpaz) [#178](https://github.com/erichelgeson/BlueSCSI/discussions/178)
+* XV-5080 (tested by [manpaz](https://github.com/manpaz)) [#178](https://github.com/erichelgeson/BlueSCSI/discussions/178)
 
 ### Yamaha
 * A3000 (tested by Jiri Vermirovsky) - Note that the A3000 is known for its slow SCSI operation in general.  
