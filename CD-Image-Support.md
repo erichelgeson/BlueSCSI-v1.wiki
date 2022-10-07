@@ -1,4 +1,4 @@
-SCSI CD Support is currently in the Optical Beta release https://github.com/erichelgeson/BlueSCSI/releases/tag/v1.1-JOKKER-OPTICAL-20220705
+SCSI CD Support is currently in any release greater than `v1.1-20220917`.
 
 ## Usage
 
