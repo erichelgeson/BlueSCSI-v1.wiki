@@ -196,3 +196,8 @@ Tested with `v1.1-SNAPSHOT-20220617`:
 ## Working
 
 * NeXT Cube 040
+
+# Atari
+
+## Working
+* Atari TT030 (tested by [fdanapfel](https://github.com/fdanapfel)) [#178](https://github.com/erichelgeson/BlueSCSI/issues/171)
