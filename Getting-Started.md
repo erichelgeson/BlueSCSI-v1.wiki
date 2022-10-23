@@ -44,6 +44,6 @@ If you're having trouble check out the [troubleshooting guide](https://github.co
 
 If you want the full vintage experience of installing and configuring your OS this you're in the right place. You can grab [pre-formatted blank images here](https://github.com/erichelgeson/BlueSCSI/wiki/Usage#premade-images) and drop them on your SD card. Note any blank file will work, these are just pre-formatted HFS and ready to install.
 
-[Disk Jockey](https://bluescsi.onegeekarmy.eu/diskjockey/) is an app for modern macs that allow you to create properly formatted blank disk images. 
+[Disk Jockey](https://diskjockey.onegeekarmy.eu/) is an app for modern Macs (Mac OS X 10.11 and up) that allow you to create properly formatted blank disk images and partition them.
 
 Now that you're up and running you'll probably want to [load some software on your image](https://github.com/erichelgeson/BlueSCSI/wiki/Transferring-files-(Mac)).
