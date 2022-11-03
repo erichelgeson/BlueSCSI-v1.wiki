@@ -190,6 +190,7 @@ Tested with `v1.1-SNAPSHOT-20220617`:
 * Adaptec AHA-2940UW SCSI controller (tested by Deksor)
 * Kouwell KW-801V75 SCSI controller (tested by Deksor)
 * Tekram DC-390F SCSI controller (tested by Deksor)
+* Adaptec SCSI Card 39160 PCI controller (tested by @FlamelilyIT
 
 # NeXT
 
