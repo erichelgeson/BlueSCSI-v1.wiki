@@ -7,6 +7,7 @@ Yes that is a lot of text below, because it covers most cases of issues we've se
 * Use only ONE image on the SD card, Use one from the Mega drive under the Usage page.
 * Try a different SD card (different brand)
 * Clean the SD Card contacts and SD Card slot with IPA
+* Update to the [latest version](https://github.com/erichelgeson/BlueSCSI-Updater)
 
 If you are still having issues continue reading or ask in Discord or TinkerDifferent.com. We'll ask if you've done the steps above first!
 
