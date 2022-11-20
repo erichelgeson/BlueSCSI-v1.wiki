@@ -24,9 +24,7 @@ If you are still having issues continue reading or ask in Discord or TinkerDiffe
 
 ![](https://raw.githubusercontent.com/TomRBarber/BlueSCSI/main/docs/images/SolderExamples.jpg)
 
-* **1.0-a/b/c** Make sure Resistor networks are facing the correct way, and the BluePill is inserted onto the board with the USB next to the SD.
-
-![](https://github.com/TomRBarber/BlueSCSI/raw/main/docs/images/orientation.png)
+* Validate the Resistor nets are facing the correct way and the BluePill is inserted correctly. See the [assembly page](https://github.com/erichelgeson/BlueSCSI/wiki/Assembly) for details on your version.
 
 * Check the chip on the BluePill itself, make sure no solder balls or anything(If there are, sometimes you can just knock them off with a small screwdriver or toothpick, sometimes you’ll need to use an iron and flux/wick)
 
