@@ -41,7 +41,7 @@ Need a good copy
 
 ### Mac OS 8.5
 
-Need a good copy
+* 8.5 https://mega.nz/file/l0BiiYBJ#WG5haxss0LV3dm6hfqmE28UxUyWMAUK7BZnc9Rb__T4
 
 ### Mac OS 8.6
 
