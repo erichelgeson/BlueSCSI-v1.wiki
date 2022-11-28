@@ -118,6 +118,7 @@ These results are reported by the community. If your BlueSCSI works in a sampler
 
 * S1100 (tested by @barsik44) - Note that Akai S1100 has specific filesystem which you can explore only with "[akaitutil](https://sourceforge.net/projects/akaiutil/)" tool. Image is still same *.hda but sampler (and akaiutil) makes 60mb partitions on it 
 * S3000XL (tested by Mirosław Dmitruk) - both regular device images and CD ISO images can be used. The CD ISOs are read-only.
+* DPS12
 
 ### E-Mu
 * E5000 Ultra (tested by Jiri Vermirovsky)
