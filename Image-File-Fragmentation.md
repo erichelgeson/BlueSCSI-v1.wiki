@@ -1,6 +1,8 @@
 ## What?
 
-If the image file on your SD card is fragmented it can impact the performance. You will see a warning like:
+If the image file on your SD card is fragmented it can impact the performance. 
+
+You will see a warning:
 ```
  - file is fragmented, see https://github.com/erichelgeson/BlueSCSI/wiki/Image-File-Fragmentation
 ```
