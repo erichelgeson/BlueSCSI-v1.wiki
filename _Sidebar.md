@@ -15,7 +15,7 @@
   * [Termination](https://github.com/erichelgeson/BlueSCSI/wiki/Termination)
 * Advanced
   * [Image Sets](https://github.com/erichelgeson/BlueSCSI/wiki/Image-Sets)
-  * [SCSI Vendor Config](https://github.com/erichelgeson/BlueSCSI/wiki/SCSI-Vendor-Config)
+  * [Settings](https://github.com/erichelgeson/BlueSCSI/wiki/Advanced-Settings)
   * [Flashing](https://github.com/erichelgeson/BlueSCSI/wiki/Flashing)
   * [BluePills](https://github.com/erichelgeson/BlueSCSI/wiki/BluePill-(STM32)-Compatibility-(Clones-Fakes))
   * [External LED](https://github.com/erichelgeson/BlueSCSI/wiki/External-LED)
