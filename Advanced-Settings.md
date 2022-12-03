@@ -24,3 +24,5 @@ ST410800N·······
 ## Mega STE Mode `MSTE_MODE`
 
 If you have a MegaSTE place a file in the root of your SD card named `MSTE_MODE`. This will map SCSI ID's to LUN's as required for this devices (and possibly others)
+
+This mode was added in release `v1.1-20221203`
