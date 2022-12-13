@@ -2,6 +2,7 @@
 
 Yes that is a lot of text below, because it covers most cases of issues we've seen! Here is the TL:DR version which you should do before asking for help (or we'll just refer you back to this!)
 
+* Check for any known issues or gotchas on the [Supported Systems ](https://github.com/erichelgeson/BlueSCSI/wiki/Supported-Systems)page.
 * Format with [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/) Chose the "Overwrite format" option.
 * Power the device via USB.
 * Use only ONE image on the SD card, Use one from the Mega drive under the Usage page.
@@ -19,7 +20,7 @@ If you are still having issues continue reading or ask in Discord or TinkerDiffe
 
 # Troubleshooting Hardware
 ## General
-* Do not adjust any jumpers on the BluePill micro controller itself(the 2 near the USB port). Those are used for programming the device and can potentially erase the memory
+* Do not adjust any jumpers on the BluePill micro controller itself(the 2 near the USB port). Those are used for programming the device.
 * Double check solder connections. Ensure no solder bridges, cold or broken solder joints, bad solder connections, etc. If in doubt, can’t hurt to touch it up.
 
 ![](https://raw.githubusercontent.com/TomRBarber/BlueSCSI/main/docs/images/SolderExamples.jpg)
