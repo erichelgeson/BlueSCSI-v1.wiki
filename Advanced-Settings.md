@@ -15,7 +15,7 @@ If you wish to override this you can place a text file on the root of the SD Car
 
 Example (`·` == `blank space`):
 ```
-SEAGATE··
+SEAGATE·
 ST410800N·······
 1.0·
 
