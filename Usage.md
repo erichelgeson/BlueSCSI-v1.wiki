@@ -32,7 +32,7 @@ If you'd like a video walk through of these steps here are a few:
 
 #### Bad 
 
-`HD99_712 foo bar fizz buzz bang.hda` Over 32 chars and invalid SCSI/LUN/Block size
+`HD99_712 foo bar fizz buzz bang very very very very very very very long.hda` Over 64 chars and invalid SCSI/LUN/Block size
 
 If no image files are found PC13 will pulse on and off. Check the LOG.txt on the root of the SD card for any errors.
 
