@@ -159,7 +159,7 @@ Currently none of the core developers have Amiga machines to test with so these 
 * Amiga 2500UX with an A2091 SCSI card - Sees drive, but throws error.
 
 # |D|i|g|i|t|a|l|
-Multia/Universal Desktop Box, installed into internal SCSI, shows up in SRM console, however repeatedly shows parity errors during installation of Tru64 UNIX
+Multia/Universal Desktop Box, installed into internal SCSI, shows up in SRM console, and can install Tru64 Unix from a CD emulated by the BlueSCSI. Tru64 4.0F works well, it does not show parity errors and does not swap as much as 5.1B, don't install 5.1B as it complains about parity errors and the performance is horrible.
 
 # SGI
 Short test: partitioned, formated and mounted drive. Copied files, umounted and remounted. Verified contents and able to execute binaries from BlueSCSI. Tested on external BUS.
