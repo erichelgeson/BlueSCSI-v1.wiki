@@ -202,6 +202,7 @@ Tested with `v1.1-SNAPSHOT-20220617`:
 
 ## Working
 
+* NeXT Cube 030 (using Molex to Berg power adaptor)
 * NeXT Cube 040
 
 # Atari
