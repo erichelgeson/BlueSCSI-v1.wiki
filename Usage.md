@@ -1,6 +1,6 @@
 Hard Disk image files are placed in the root directory of a `ExFat` or `FAT32` formatted SD card. [`ExFat` is much faster](https://twitter.com/theory_retro/status/1376571371694723076). Use a premade or blank disk below. You can have up to 7 image files on one BlueSCSI.
 
-Note: BlueSCSI images are compatible with the [RaSCSI](https://rascsi.com) and Basilisk II emulator.
+Note: BlueSCSI images are compatible with the [PiSCSI](https://piscsi.com) and Basilisk II emulator.
 
 The naming convention is as follows (file name max 64 characters). Note you may use multiple images at a time with different SCSI ID's.
 
@@ -42,7 +42,7 @@ Premade images are handy to just drop onto your SD card and go. Use [one of thes
 
 * A collection of blanks and premade images - https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg
 
-* Premade for RaSCSI work on BlueSCSI too - Rename the files based on the Usage instructions above. - https://macintoshgarden.org/apps/rascsi-reloaded
+* Premade for PiSCSI work on BlueSCSI too - Rename the files based on the Usage instructions above. - https://macintoshgarden.org/apps/piscsi-rascsi
 
 * A nice image that works with the **Mac Plus** with 1000 apps/games - https://archive.org/details/macpack-20211212
 
