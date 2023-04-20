@@ -209,21 +209,3 @@ Tested with `v1.1-SNAPSHOT-20220617`:
 
 ## Working
 * Atari TT030 (tested by [fdanapfel](https://github.com/fdanapfel)) [#178](https://github.com/erichelgeson/BlueSCSI/issues/171)
-
-# X68000
-
-## Working
-* Turn termination off on the board
-* Use the following bluescsi.ini file settings
-```
-[SCSI]
-Debug = 0
-SelectionDelay = 0
-PhyMode = 0
-Quirks = 0
-EnableUnitAttention = 0
-EnableSCSI2 = 0
-EnableSelLatch = 0
-MapLunsToIDs = 0
-MaxSyncSpeed = 5
-```
