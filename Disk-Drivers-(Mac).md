@@ -2,26 +2,26 @@ The drivers you use either with a pre-made image or yourself can make all the di
 
 ## Apple
 
-### Apple SC HD Setup
+### Apple HD SC Setup
 
 Apple drivers are compatible with almost every Mac. Formatting can take hours so grab one of our pre-formatted blanks from the [[Usage|Usage]] page instead of formatting on a vintage machine. 
 
-If you are making a image to share with may different systems, this is the best choice.
+If you are making an image to share with many different systems, this is the best choice.
 
 ### Drive Setup
 
-Using Drive Setup on OS 7.1+ is recommended for 030 machines and above.
+Using Drive Setup on System 7.1+ is recommended for 68030 machines and above.
 
-NOTE: Drive Setup drivers will not work on a Mac Plus - use Apple SC HD Setup.
+NOTE: Drive Setup drivers will not work on a Macintosh Plus; use Apple HD SC Setup.
 
 ## LIDO
 
-LIDO is not recommended as it affects performance, and is incompatible with the Macintosh Plus.
+LIDO is not recommended as it affects performance and is incompatible with the Macintosh Plus.
 
-## Lacie
+## LaCie Silverlining
 
-Does work but does not seem to change any performance or compatibility over LIDO.
+Does work but does not seem to improve performance or compatibility over LIDO.
 
-## FWB Toolkit
+## FWB Hard Disk ToolKit
 
-Incompatible with the Macintosh Plus
+Incompatible with the Macintosh Plus.
