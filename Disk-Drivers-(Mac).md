@@ -4,7 +4,7 @@ The drivers you use either with a pre-made image or yourself can make all the di
 
 ### Apple SC HD Setup
 
-Apple drivers are compatible with almost every Mac. Formatting can take hours so grab one of our pre-formatted blanks from the Usage page instead of formatting on a vintage machine. 
+Apple drivers are compatible with almost every Mac. Formatting can take hours so grab one of our pre-formatted blanks from the [Usage](../Usage) page instead of formatting on a vintage machine. 
 
 If you are making a image to share with may different systems, this is the best choice.
 
