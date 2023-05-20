@@ -14,7 +14,7 @@ The most common scenarios usually require termination to be enabled.
 
 ## How to enable
 
-Termination is enabled by the two jumpers next to the resistor networks. For the termination to work it must be supplied with termination power on the SCSI bus. BlueSCSI v1.1a does not provide termination power to the SCSI bus. Your host controller usually supplies this power, but may not. Check the [Supported-Systems](https://github.com/erichelgeson/BlueSCSI/wiki/Supported-Systems) page for more information on your system.
+Termination is enabled by the two jumpers next to the resistor networks. For the termination to work it must be supplied with termination power on the SCSI bus. BlueSCSI v1.1a, v2 Laptop and v2 DB25 models do not provide termination power to the SCSI bus. BlueSCSI v2 Desktop model has an option to provide termination power if needed. Your host controller usually supplies this power, but may not. Check the [Supported-Systems](https://github.com/erichelgeson/BlueSCSI/wiki/Supported-Systems) page for more information on your system.
 
 ## Termination Issues
 
