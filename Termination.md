@@ -6,15 +6,15 @@ Termination is tricky to get right in any SCSI chain. Here is what you'll need t
 
 Via: https://www.techopedia.com/definition/17304/scsi-termination
 
-## How to enable
-
-Termination is enabled by the two jumpers next to the resistor networks.
-
 ## When to enable
 
 Termination is required at the end of a chain of SCSI devices. If BlueSCSI is the only device, termination must be on. If BlueSCSI is in the middle of a chain then it must be off.
 
-The most common scenarios in usually require termination to be enabled.
+The most common scenarios usually require termination to be enabled.
+
+## How to enable
+
+Termination is enabled by the two jumpers next to the resistor networks. For the termination to work it must be supplied with termination power on the SCSI bus. BlueSCSI v1.1a does not provide termination power to the SCSI bus. Your host controller usually supplies this power, but may not. Check the [Supported-Systems](https://github.com/erichelgeson/BlueSCSI/wiki/Supported-Systems) page for more information on your system.
 
 ## Termination Issues
 
