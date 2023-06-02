@@ -8,7 +8,7 @@ Yes that is a lot of text below, because it covers most cases of issues we've se
   - 5x flashes means no SD card found - clean the SD Card and reformat with the SD Memory Card Formatter
 * Format with [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/) Chose the "Overwrite format" option.
 * Power the device via USB.
-* Use only ONE image on the SD card, Use one from the Mega drive under the Usage page.
+* Use only ONE image on the SD card, Use one from the Mega drive under the [Usage](https://github.com/erichelgeson/BlueSCSI/wiki/Usage) page.
 * Try a different SD card (different brand)
 * Clean the SD Card contacts and SD Card slot with IPA
 * Update to the [latest version](https://github.com/erichelgeson/BlueSCSI-Updater)
