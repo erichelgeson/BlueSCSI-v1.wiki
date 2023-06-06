@@ -1,12 +1,12 @@
 ## Using an Emulator
 
-Emulators that support "drive" based images can mount BlueSCSI images as well! 
+Emulators that support "Device" images can mount BlueSCSI images as well! 
 
 * [Ample (MAME)](https://github.com/ksherlock/ample)
 * [Basilisk II](https://basilisk.cebix.net/)
 * [SheepShaver](https://sheepshaver.cebix.net/)
 
-Note: Mini vMac does not work with drive images.
+Note: Mini vMac does not work with device images.
 
 ## CiderPress (Windows)
 
