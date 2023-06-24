@@ -198,6 +198,7 @@ Tested with `v1.1-SNAPSHOT-20220617`:
 * Adaptec SCSI Card 39160 PCI controller (tested by @FlamelilyIT)
 * Future Domain TMC-850 (tested by VicNor)
 * PC-XT Clone with Seagate ST-02 Controller Card ([pivanow](https://github.com/erichelgeson/BlueSCSI/discussions/233))
+* IBM 5150 (tested by @BigBadBiologist)
 
 # NeXT
 
