@@ -7,7 +7,7 @@ Read through all instructions before starting.
 Verify you have all the components
 * Preprogrammed STM32 BluePill with 2x 20 pin headers
 * BlueSCSI 1.1 desktop PCB
-* 50 pin male SCSI connector
+* [50 pin male SCSI connector](https://www.mouser.com/ProductDetail/517-30350-6002)
 * 2x [Diodes](https://www.mouser.com/ProductDetail/583-1N5818-T)
 * 2x [220ohm Resistor Networks](https://www.mouser.com/ProductDetail/652-4610X-1LF-220)
 * 2x [330ohm Resistor Networks](https://www.mouser.com/ProductDetail/652-4610X-1LF-330)
