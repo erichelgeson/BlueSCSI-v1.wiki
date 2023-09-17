@@ -7,12 +7,12 @@ Read through all instructions before starting.
 Verify you have all the components
 * Preprogrammed STM32 BluePill with 2x 20 pin headers
 * BlueSCSI 1.1 desktop PCB
-* 2x Diodes
+* 2x [Diodes](https://www.mouser.com/ProductDetail/583-1N5818-T)
 * 50 pin male SCSI connector
-* 2x 220ohm Resistor Networks
-* 2x 330ohm Resistor Networks
-* MicroSD Socket
-* Berg connector
+* 2x [220ohm Resistor Networks](https://www.mouser.com/ProductDetail/652-4610X-1LF-220)
+* 2x [330ohm Resistor Networks](https://www.mouser.com/ProductDetail/652-4610X-1LF-330)
+* [MicroSD Socket](https://www.mouser.com/ProductDetail/538-104031-0811)
+* [Berg connector](https://www.mouser.com/ProductDetail/571-1718254)
 * 2x 2 pin headers with jumpers
 * 2x 2 pin headers for LEDs (optional)
 * 2x 330ohm 1/8w resistors for LEDs (optional)
