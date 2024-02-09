@@ -48,15 +48,19 @@ Windows (95 and above) will automatically list CDROM drives from BlueSCSI, once 
 2. DOS Real Mode ASPI CD driver
 
 These are typically SYS files loaded via CONFIG.SYS. Using an Adaptec AHA-1542c ISA card as an example, you need:
-* ASPI4DOS.SYS - Real Mode driver for 1540/1542/1544 cards
-* ASPICD.SYS - Adaptec's Universal SCSI CDROM driver
+* `ASPI4DOS.SYS` - Real Mode driver for 1540/1542/1544 cards
+* `ASPICD.SYS` - Adaptec's Universal SCSI CDROM driver
 
-In your CONFIG.SYS, you'd have:
+In your `CONFIG.SYS`, you'd have:
+```
 DEVICE=C:\ASPI4DOS.SYS /D
 DEVICE=C:\ASPICD.SYS /D:CDROM
+```
 
-And in your AUTOEXEC.BAT, you'd have:
-C:\MSCDEX.EXE  /D:CDROM
+And in your `AUTOEXEC.BAT`, you'd have:
+```
+C:\MSCDEX.EXE /D:CDROM
+```
 
 With this setup, you'd be able to boot to DOS and have any ISOs on your BlueSCSI show up as CDROM drive letters, fully accessible/usable in DOS and Windows 3.1/3.11. These steps are doable with Windows 95 and 98 also but the native Windows 95/98 drivers should be used instead.
 
@@ -67,11 +71,13 @@ _OR_
 * Using the Real Mode drivers for the SCSI card and removable drive.
 
 For cards without the "Set Removable Drives as Fixed" option, or cards without a BIOS, you can still use removable drives in DOS with the drivers noted above. Using an Adaptec AHA-1542c ISA card as an example once more, you need:
-* ASPI4DOS.SYS - Real Mode driver for 1540/1542/1544 cards
-* ASPIDISK.SYS - Adaptec's Universal Removable Disk driver
+* `ASPI4DOS.SYS` - Real Mode driver for 1540/1542/1544 cards
+* `ASPIDISK.SYS` - Adaptec's Universal Removable Disk driver
 
-In your CONFIG.SYS, you'd have:
+In your `CONFIG.SYS`, you'd have:
+```
 DEVICE=C:\ASPI4DOS.SYS /D
 DEVICE=C:\ASPIDISK.SYS
+```
 
 After booting to DOS, you'll now have additional drive letters, one for each removable drive you have connected.
