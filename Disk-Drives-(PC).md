@@ -10,7 +10,7 @@ Notable Example Cards: Adaptec 2930CU, Adaptec 1522, Adaptec 1542c
 
 SCSI cards with a BIOS will present their own setup/configuration prompt during the initial boot before DOS/Windows begins to load. These cards are bootable and allow a BlueSCSI-hosted hard drive. 
 
-Depending on your computer's BIOS and options, you may need to either change hte boot order to either "A, SCSI" or "SCSI, A". Some older BIOS options may only have "C, A" or "A, C" as options. In such systems, do _not_ use or have an IDE hard drive connected.
+Depending on your computer's BIOS and options, you may need to either change the boot order to either "A, SCSI" or "SCSI, A". Some older BIOS options may only have "C, A" or "A, C" as options. In such systems, do _not_ use or have an IDE hard drive connected.
 
 ### Cards without a BIOS
 Notable Example Cards: Adaptec 2910, Adaptec 1505, Adaptec 2906
