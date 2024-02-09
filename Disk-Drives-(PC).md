@@ -25,7 +25,7 @@ If you intend to load your OS and boot from a drive presented by a BlueSCSI devi
 This is not a fully comprehensive guide but will work for the vast majority of 386 and higher machines. For 8086/8088 or 286 machines, they're simpler and will just boot from the first available drive controller.
 
 ### Motherboard BIOS
-Make sure the motherboard's BIOS has the option for "Load option ROMs on add-in cards" is enabled. Some motherboard BIOSes may have it listed as 'Enable bootable cards". If this is **not** set, then the BIOS on the SCSI card will not be allowed to load.
+Make sure the motherboard's BIOS has the option for "Load option ROMs on add-in cards" and it is enabled. Some motherboard BIOSes may have it listed as "Enable bootable cards". If this is **not** set, then the BIOS on the SCSI card will not be allowed to load.
 
 ### SCSI Card
 1. Make sure the SCSI card's BIOS/configuration has "Enable INT 13" set as on. This ensures the card's BIOS is placed in the proper memory block for DOS/Windows (even NT, 2000, and XP) can boot after the BIOS hands off to the operating system
