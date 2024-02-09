@@ -1,4 +1,4 @@
-Drives hosted on a BlueSCSI (v1 or v2) work with IBM Compatible PCs also. Since PCs are a bit more flexible and can be setup in multiple configurations, there are a few items to check and configure for the best possible experience.
+Drives hosted on a BlueSCSI (v1 or v2) work with IBM Compatible PCs also. Since PCs are a bit more flexible, and can be setup in multiple configurations, there are a few items to check and configure for the best possible experience.
 
 ## SCSI Card Types
 Discounting the card slot type, PC Compatible cards come in 2 basic types:
