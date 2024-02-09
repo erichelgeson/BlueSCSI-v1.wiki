@@ -7,6 +7,7 @@
   * [Performance](https://github.com/erichelgeson/BlueSCSI/wiki/Performance)
   * [Supported Systems](https://github.com/erichelgeson/BlueSCSI/wiki/Supported-Systems)
   * [Disk Drivers(Mac)](https://github.com/erichelgeson/BlueSCSI/wiki/Disk-Drivers-(Mac))
+  * [Disk Drives(PC)](https://github.com/erichelgeson/BlueSCSI/wiki/Disk-Drives-(PC))
   * [Transferring files (Mac)](https://github.com/erichelgeson/BlueSCSI/wiki/Transferring-files-(Mac))
   * [CD Image Support](https://github.com/erichelgeson/BlueSCSI/wiki/CD-Image-Support)
   * [Mac CD to HDD (Hack!)](https://github.com/erichelgeson/BlueSCSI/wiki/Mac-CD-to-HDD-(Hack!))
