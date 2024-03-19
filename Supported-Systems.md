@@ -212,3 +212,9 @@ Tested with `v1.1-SNAPSHOT-20220617`:
 
 ## Working
 * Atari TT030 (tested by [fdanapfel](https://github.com/fdanapfel)) [#178](https://github.com/erichelgeson/BlueSCSI/issues/171)
+
+# Commodore
+
+## Working
+
+* CMD HD (Creative Micro Designs) (tested using internal 50 pin connector on V1 BlueSCSI)
