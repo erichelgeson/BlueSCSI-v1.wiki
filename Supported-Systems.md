@@ -144,15 +144,6 @@ Using the A3000, a disk can be split in up to 8 partitions and then formatted. T
 *To be confirmed*: A3000 v1 supports partitions of up to 512 MB each. To max it out, you would need a disk image of at least 4GB (8 x 512MB).
 * RS7000 (tested by @tudd). 1 GB and 2GB partitions work - maybe more!
 
-# Professional Audio Gear
-
-These results are reported by the community. If your BlueSCSI works in a device unlisted here, please report it!
-
-## Working
-
-### 360 Systems
-* Model DR-550 InstantReplay Hard Disk Audio (tested by @LukeJenkins) - Used Initiator mode to dump a very loud Quantum Fireball ST and then target mode in place of the hard drive. 
-
 # Amiga
 
 Currently none of the core developers have Amiga machines to test with so these are reported by the community.
