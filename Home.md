@@ -1,6 +1,7 @@
 # BlueSCSI v1
 
-**NOTE**: If you are looking for _**BlueSCSI v2**_ documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
 
 BlueSCSI is a low cost, easy to assemble, open hardware, and open software SCSI solution for vintage computers.
 
