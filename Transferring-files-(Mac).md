@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+
 ## Using an Emulator
 
 Emulators that support "Device" images can mount BlueSCSI images as well! 
