@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+
 BlueSCSI has worked with ALL (yes all) Clones, Fakes, etc of the STM32F103C chip.
 
 ### Clones
