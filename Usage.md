@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+
 Hard Disk image files are placed in the root directory of a `ExFat` or `FAT32` formatted SD card. [`ExFat` is much faster](https://twitter.com/theory_retro/status/1376571371694723076). Use a premade or blank disk below. You can have up to 7 image files on one BlueSCSI.
 
 Note: BlueSCSI images are compatible with [PiSCSI](https://piscsi.com), [SCSI2Pi](https://www.scsi2pi.net) and the Basilisk II emulator.
