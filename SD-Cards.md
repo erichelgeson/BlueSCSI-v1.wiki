@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+
 **FIRST** - Format every card first with the [SD Card Formatter Utility](https://www.sdcard.org/downloads/formatter/) - this will fix 99% of issues. Afterwards use your OS Formatter utility to format the card as exFAT.
 
 Most SD Card should work. If you are buying a new card go for one that is a name brand such as Western Digital, Samsung EVO, or Kingston Canvas (to name a few). 
