@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+
 Termination is tricky to get right in any SCSI chain. Here is what you'll need to know for BlueSCSI.
 
 ## What is termination
