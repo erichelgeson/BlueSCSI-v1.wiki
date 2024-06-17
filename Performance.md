@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+
 # TLDR
 
 When using the BlueSCSI on a Vintage Mac you can expect about `1.2MB/sec` read, `1.2MB/sec` write, `1ms` seek. Keep reading to see what factors may influence your speed.
