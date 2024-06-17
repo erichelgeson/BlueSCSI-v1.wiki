@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+
 The drivers you use either with a pre-made image or yourself can make all the difference between having a bootable machine or one that crashes at startup.
 
 ## Apple
