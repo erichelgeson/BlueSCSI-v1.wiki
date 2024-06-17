@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+
 ## 1.1-a Desktop
 
 Small footprint for mounting to an internal bracket https://github.com/erichelgeson/BlueSCSI/blob/main/3D-Files/1.1/internal-50pin/bluescsi11a_kerosmacmodsv2.stl.zip
