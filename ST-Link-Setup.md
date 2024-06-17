@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+
 ## STLinkV2 Setup
 
 STLink's are device programmers needed to load the USB Bootloader or for development and debugging. If your BlueSCSI has USB capability you do not need this.
