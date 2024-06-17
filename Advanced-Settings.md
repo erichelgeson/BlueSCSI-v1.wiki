@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+
 # New Settings File
 
 From [v1.1-20230708](https://github.com/erichelgeson/BlueSCSI/releases/tag/v1.1-20230708), BlueSCSI now uses the file `bluescsi.ini` located on the root of the SD card to configure all custom settings.
