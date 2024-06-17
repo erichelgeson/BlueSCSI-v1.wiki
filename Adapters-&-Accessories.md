@@ -1,3 +1,6 @@
+> [!IMPORTANT] 
+> If you are looking for **_BlueSCSI v2_** documentation please go here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki
+
 A list of open adapters and accessories for your BlueSCSI
 
 ### Compatible with 1.0-*
