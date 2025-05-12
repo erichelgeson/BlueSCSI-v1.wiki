@@ -48,7 +48,7 @@ Premade images are handy to just drop onto your SD card and go. Use [one of thes
 
 * Premade for PiSCSI work on BlueSCSI too - Rename the files based on the Usage instructions above. - https://macintoshgarden.org/apps/piscsi-rascsi
 
-* A nice image that works with the **Mac Plus** with 1000 apps/games - https://archive.org/details/macpack-20211212
+* A nice image that works with the **Mac Plus** with 1000 apps/games - https://archive.org/details/macpack
 
 * Create your own custom disk images with [Disk Jockey](https://diskjockey.onegeekarmy.eu)
 
