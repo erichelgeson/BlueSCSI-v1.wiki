@@ -184,12 +184,10 @@ Tested similar as for SGI.
 
 * Ultra60 (tested by @jgilje)
 
-## Not Working
+Tested with `1.1-20221203-USB`:
 
-Tested with `v1.1-SNAPSHOT-20220617`:
-
-* SPARCstation IPX : Detected by `probe-scsi` in OpenBoot, but all other operations fail (tested by @gammy)
-* SPARCstation 10: Same IPX (tested by @gammy)
+* SPARCstation IPX : installs and runs Solaris without issue
+* SPARCstation 10: Same IPX
 
 # PC
 
